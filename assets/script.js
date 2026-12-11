@@ -7,7 +7,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // 1. No Google Sheets: Arquivo > Compartilhar > Publicar na web
   // 2. Escolha apenas a aba "Agenda Site" e o formato "Valores separados por vírgula (.csv)"
   // 3. Cole a URL gerada entre as aspas abaixo:
-  const AGENDA_CSV_URL = '';
+  const AGENDA_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSx4ndZIGvBPi-VcSI3geNUKsxmLILaWE8xTMB-PvK6lD3akELpgNvxakbdc0KGNnyA-_tBwWVt2bQ1/pub?gid=0&single=true&output=csv';
 
   const CARD_HOVER_CONFIG = {
     selector: '.interactive-card',
