@@ -61,4 +61,18 @@ document.addEventListener('DOMContentLoaded', () => {
       openWhatsAppChat();
     });
   }
+
+  /* =========================================================
+     5. MARCAÇÃO AUTOMÁTICA DO LINK ATIVO NO NAVBAR
+     ========================================================= */
+  const currentFile = window.location.pathname.split('/').pop() || 'index.html';
+  const allNavLinks = document.querySelectorAll('.nav-links .nav-link');
+
+  allNavLinks.forEach((link) => {
+    link.classList.remove('active');
+    const linkFile = link.getAttribute('href').split('/').pop();
+    if (linkFile === currentFile) {
+      link.classList.add('active');
+    }
+  });
 });
