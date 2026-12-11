@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nossas Matérias | Reforço de Biomedicina da Malu</title>
+
+  <!-- Google Fonts exatas da identidade visual -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="../assets/style.css" />
+</head>
+<body>
+  <!-- ================= HEADER / NAVBAR ================= -->
+  <header class="navbar">
+    <div class="container navbar-content">
+      <!-- Logo Esquerda -->
+      <a href="../index.html" class="brand">
+        <svg class="brand-dna" viewBox="0 0 48 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M12 6C12 20 36 22 36 32C36 42 12 44 12 58" stroke="#1E3524" stroke-width="3.2" stroke-linecap="round"/>
+          <path d="M36 6C36 20 12 22 12 32C12 42 36 44 36 58" stroke="#1E3524" stroke-width="3.2" stroke-linecap="round"/>
+          <line x1="15" y1="12" x2="33" y2="12" stroke="#1E3524" stroke-width="2.4" stroke-linecap="round"/>
+          <line x1="19" y1="19" x2="29" y2="19" stroke="#1E3524" stroke-width="2.4" stroke-linecap="round"/>
+          <line x1="19" y1="45" x2="29" y2="45" stroke="#1E3524" stroke-width="2.4" stroke-linecap="round"/>
+          <line x1="15" y1="52" x2="33" y2="52" stroke="#1E3524" stroke-width="2.4" stroke-linecap="round"/>
+        </svg>
+        <div class="brand-text">
+          <span>Reforço de</span>
+          <span>Biomedicina</span>
+          <span class="brand-line-star">
+            da Malu
+            <svg class="inline-sparkle" viewBox="0 0 24 24" fill="#C49B45" aria-hidden="true">
+              <path d="M12 1L14.5 9.5L23 12L14.5 14.5L12 23L9.5 14.5L1 12L9.5 9.5L12 1Z"/>
+            </svg>
+          </span>
+        </div>
+      </a>
+
+      <div class="nav-divider" aria-hidden="true"></div>
+
+      <!-- Botão Mobile -->
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- Links de Navegação (Matérias marcado como active) -->
+      <nav class="nav-links" id="navLinks">
+        <a href="../index.html" class="nav-link">Início</a>
+        <a href="horarios.html" class="nav-link">Horários</a>
+        <a href="reforco_ensino_medio.html" class="nav-link nav-multiline">
+          Reforço para<br />Ensino Médio e Fundamental
+        </a>
+        <a href="sobre-mim.html" class="nav-link">Sobre mim</a>
+        <a href="materias.html" class="nav-link active">Matérias <span class="caret">▾</span></a>
+        <a href="contato.html" class="nav-link">Contato</a>
+      </nav>
+
+      <!-- Ícone Capelo Direita -->
+      <div class="header-cap" aria-hidden="true">
+        <svg viewBox="0 0 64 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M32 6L4 20L32 34L60 20L32 6Z" fill="#1E3524"/>
+          <path d="M14 26V36C14 39.5 22 43 32 43C42 43 50 39.5 50 36V26L32 35L14 26Z" fill="#1E3524"/>
+          <path d="M55 22V35" stroke="#1E3524" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="55" cy="37" r="2.5" fill="#1E3524"/>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO CENTRALIZADO ================= -->
+    <section class="em-hero-section">
+      <!-- Formas orgânicas de fundo -->
+      <div class="em-blob-left" aria-hidden="true"></div>
+      <div class="em-blob-right" aria-hidden="true"></div>
+
+      <!-- Moléculas hexagonais decorativas nas laterais -->
+      <svg class="em-chem-left" viewBox="0 0 110 130" fill="none" aria-hidden="true">
+        <g stroke="#536652" stroke-width="2">
+          <polygon points="45,20 72,35 72,65 45,80 18,65 18,35"/>
+          <polygon points="72,65 98,80 98,110 72,125 45,110 45,80"/>
+          <line x1="45" y1="20" x2="45" y2="4"/>
+          <line x1="18" y1="65" x2="4" y2="75"/>
+          <line x1="98" y1="80" x2="108" y2="72"/>
+        </g>
+      </svg>
+
+      <svg class="em-chem-right" viewBox="0 0 120 130" fill="none" aria-hidden="true">
+        <g stroke="#536652" stroke-width="2">
+          <polygon points="65,18 92,33 92,63 65,78 38,63 38,33"/>
+          <polygon points="38,63 65,78 65,108 38,123 12,108 12,78"/>
+          <line x1="92" y1="33" x2="108" y2="22"/>
+          <line x1="92" y1="63" x2="108" y2="74"/>
+        </g>
+      </svg>
+
+      <!-- Mini DNA inclinado à direita -->
+      <svg class="em-mini-dna" viewBox="0 0 40 70" fill="none" aria-hidden="true">
+        <g transform="rotate(35 20 35)">
+          <path d="M10 6C10 22 30 24 30 35C30 46 10 48 10 64" stroke="#536652" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M30 6C30 22 10 24 10 35C10 46 30 48 30 64" stroke="#536652" stroke-width="2.4" stroke-linecap="round"/>
+          <line x1="13" y1="14" x2="27" y2="14" stroke="#536652" stroke-width="1.8"/>
+          <line x1="13" y1="56" x2="27" y2="56" stroke="#536652" stroke-width="1.8"/>
+        </g>
+      </svg>
+
+      <div class="container em-hero-content">
+        <svg class="em-star-top-right" viewBox="0 0 24 24" fill="#6F7A68" aria-hidden="true">
+          <path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5L12 0Z"/>
+        </svg>
+
+        <div class="em-title-row">
+          <svg class="em-title-atom" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <ellipse cx="32" cy="32" rx="26" ry="10" transform="rotate(-30 32 32)" stroke="#536652" stroke-width="1.8"/>
+            <ellipse cx="32" cy="32" rx="26" ry="10" transform="rotate(30 32 32)" stroke="#536652" stroke-width="1.8"/>
+            <ellipse cx="32" cy="32" rx="26" ry="10" transform="rotate(90 32 32)" stroke="#536652" stroke-width="1.8"/>
+            <circle cx="32" cy="32" r="3.5" fill="#536652"/>
+          </svg>
+
+          <h1 class="em-hero-title">Nossas Matérias</h1>
+        </div>
+
+        <div class="em-cursive-row">
+          <p class="em-hero-cursive">Conteúdo completo e personalizado</p>
+          <span class="sparkle-cluster" aria-hidden="true">
+            <svg class="sp-main" viewBox="0 0 24 24" fill="#C49B45">
+              <path d="M12 0L14.8 9.2L24 12L14.8 14.8L12 24L9.2 14.8L0 12L9.2 9.2L12 0Z"/>
+            </svg>
+            <svg class="sp-sub" viewBox="0 0 24 24" fill="#C49B45">
+              <path d="M12 0L14.8 9.2L24 12L14.8 14.8L12 24L9.2 14.8L0 12L9.2 9.2L12 0Z"/>
+            </svg>
+          </span>
+        </div>
+
+        <p class="em-hero-desc">
+          Reforço escolar e universitário preparado para descomplicar cada disciplina:
+        </p>
+
+        <svg class="em-star-left" viewBox="0 0 24 24" fill="#C49B45" aria-hidden="true">
+          <path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5L12 0Z"/>
+        </svg>
+        <svg class="em-star-bottom" viewBox="0 0 24 24" fill="#C49B45" aria-hidden="true">
+          <path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5L12 0Z"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ================= GRADE DE 12 MATÉRIAS (3 FILEIRAS DE 4 CARDS) ================= -->
+    <section class="mat-section">
+      <div class="container mat-grid">
+        <!-- 1. GENÉTICA BÁSICA -->
+        <article class="info-card interactive-card mat-card">
+          <div class="card-header mat-card-header">
+            <svg class="card-header-icon mat-card-icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <g transform="rotate(35 20 20)">
+                <path d="M12 4C12 14 28 15 28 20C28 25 12 26 12 36" stroke="#C49B45" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M28 4C28 14 12 15 12 20C12 25 28 26 28 36" stroke="#C49B45" stroke-width="2.5" stroke-linecap="round"/>
+                <line x1="14" y1="9" x2="26" y2="9" stroke="#C49B45" stroke-width="2"/>
+                <line x1="14" y1="31" x2="26" y2="31" stroke="#C49B45" stroke-width="2"/>
+              </g>
+            </svg>
+            <h2 class="mat-card-title">Genética Básica</h2>
+          </div>
+          <div class="card-body mat-card-body">
+            <ul class="mat-list">
+              <li><span class="mat-dot">✦</span><span>Leis de Mendel e hereditariedade</span></li>
+              <li><span class="mat-dot">✦</span><span>Estrutura do DNA e RNA</span></li>
+              <li><span class="mat-dot">✦</span><span>Síntese proteica e mutações</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 2. MICROBIOLOGIA BÁSICA E CLÍNICA -->
+        <article class="info-card interactive-card mat-card">
+          <div class="card-header mat-card-header">
+            <svg class="card-header-icon mat-card-icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M23 11C28 12 31 18 30 25C29 29 26 32 22 33" stroke="#C49B45" stroke-width="2.8" stroke-linecap="round"/>
+              <rect x="14" y="6" width="7" height="15" rx="2" transform="rotate(-25 14 6)" fill="#C49B45"/>
+              <line x1="11" y1="26" x2="23" y2="26" stroke="#C49B45" stroke-width="2.6" stroke-linecap="round"/>
+              <path d="M9 35H31" stroke="#C49B45" stroke-width="3.2" stroke-linecap="round"/>
+              <circle cx="28" cy="23" r="3" fill="#C49B45"/>
+            </svg>
+            <h2 class="mat-card-title">Microbiologia<br />Básica e Clínica</h2>
+          </div>
+          <div class="card-body mat-card-body">
+            <ul class="mat-list">
+              <li><span class="mat-dot">✦</span><span>Bactérias, fungos e vírus</span></li>
+              <li><span class="mat-dot">✦</span><span>Culturas e diagnóstico clínico</span></li>
+              <li><span class="mat-dot">✦</span><span>Mecanismos de patogenicidade</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 3. PARASITOLOGIA -->
+        <article class="info-card interactive-card mat-card">
+          <div class="card-header mat-card-header">
+            <!-- Ícone Parasita / Microrganismo Flagelado -->
+            <svg class="card-header-icon mat-card-icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <ellipse cx="21" cy="20" rx="10" ry="7" transform="rotate(-30 21 20)" stroke="#C49B45" stroke-width="2.3"/>
+              <circle cx="19" cy="21" r="2.2" fill="#C49B45"/>
+              <circle cx="24" cy="18" r="1.6" fill="#C49B45"/>
+              <path d="M12 26C8 29 7 33 5 35" stroke="#C49B45" stroke-width="2" stroke-linecap="round"/>
+              <path d="M14 14L10 10M27 12L31 8M30 23L35 25M21 28L22 33" stroke="#C49B45" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            <h2 class="mat-card-title">Parasitologia</h2>
+          </div>
+          <div class="card-body mat-card-body">
+            <ul class="mat-list">
+              <li><span class="mat-dot">✦</span><span>Protozoários e helmintos</span></li>
+              <li><span class="mat-dot">✦</span><span>Ciclos biológicos e vetores</span></li>
+              <li><span class="mat-dot">✦</span><span>Diagnóstico e profilaxia</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 4. QUÍMICA ORGÂNICA E INORGÂNICA -->
+        <article class="info-card interactive-card mat-card">
+          <div class="card-header mat-card-header">
+            <svg class="card-header-icon mat-card-icon" viewBox="0 0 42 40" fill="none" aria-hidden="true">
+              <path d="M11 8H19M13 8V16L5 31C4.3 32.3 5.2 34 6.8 34H23.2C24.8 34 25.7 32.3 25 31L17 16V8" stroke="#C49B45" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M8 26H22" stroke="#C49B45" stroke-width="2"/>
+              <ellipse cx="30" cy="14" rx="9" ry="3.5" transform="rotate(-35 30 14)" stroke="#C49B45" stroke-width="1.6"/>
+              <ellipse cx="30" cy="14" rx="9" ry="3.5" transform="rotate(35 30 14)" stroke="#C49B45" stroke-width="1.6"/>
+              <circle cx="30" cy="14" r="2" fill="#C49B45"/>
+            </svg>
+            <h2 class="mat-card-title">Química Orgânica<br />e Inorgânica</h2>
+          </div>
+          <div class="card-body mat-card-body">
+            <ul class="mat-list">
+              <li><span class="mat-dot">✦</span><span>Ligações, estequiometria e soluções</span></li>
+              <li><span class="mat-dot">✦</span><span>Funções orgânicas e isomeria</span></li>
+              <li><span class="mat-dot">✦</span><span>Reações e mecanismos químicos</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 5. ANATOMIA -->
+        <article class="info-card interactive-card mat-card">
+          <div class="card-header mat-card-header">
+            <!-- Ícone Silhueta Anatômica -->
+            <svg class="card-header-icon mat-card-icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <circle cx="20" cy="8" r="3.5" fill="#C49B45"/>
+              <path d="M13 15C13 13.5 16 13 20 13C24 13 27 13.5 27 15L29 24H25L24 18V35H21V25H19V35H16V18L15 24H11L13 15Z" fill="#C49B45"/>
+            </svg>
+            <h2 class="mat-card-title">Anatomia</h2>
+          </div>
+          <div class="card-body mat-card-body">
+            <ul class="mat-list">
+              <li><span class="mat-dot">✦</span><span>Sistemas esquelético e muscular</span></li>
+              <li><span class="mat-dot">✦</span><span>Anatomia dos órgãos e tecidos</span></li>
+              <li><span class="mat-dot">✦</span><span>Correlação clínico-morfológica</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 6. FISIOLOGIA -->
+        <article class="info-card interactive-card mat-card">
+          <div class="card-header mat-card-header">
+            <!-- Ícone Coração Anatômico -->
+            <svg class="card-header-icon mat-card-icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M16 12V7M21 11V6M25 14L29 10" stroke="#C49B45" stroke-width="2.2" stroke-linecap="round"/>
+              <path d="M14 14C10 14 8 18 9 23C10 29 16 34 21 35C26 35 30 30 30 23C30 17 26 13 21 13C18.5 13 16.5 14 14 14Z" fill="#C49B45"/>
+              <path d="M15 20C17 22 20 22 23 19M17 25C19 27 22 27 25 25" stroke="#1E3524" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+            <h2 class="mat-card-title">Fisiologia</h2>
+          </div>
+          <div class="card-body mat-card-body">
+            <ul class="mat-list">
+              <li><span class="mat-dot">✦</span><span>Funcionamento dos sistemas</span></li>
+              <li><span class="mat-dot">✦</span><span>Homeostase e regulação</span></li>
+              <li><span class="mat-dot">✦</span><span>Mecanismos fisiológicos</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 7. BIOQUÍMICA DAS MACROMOLÉCULAS -->
+        <article class="info-card interactive-card mat-card">
+          <div class="card-header mat-card-header">
+            <!-- Ícone Estrutura Molecular / Macromolécula -->
+            <svg class="card-header-icon mat-card-icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <circle cx="20" cy="20" r="4" fill="#C49B45"/>
+              <circle cx="10" cy="11" r="3" fill="#C49B45"/>
+              <circle cx="30" cy="11" r="3" fill="#C49B45"/>
+              <circle cx="10" cy="29" r="3" fill="#C49B45"/>
+              <circle cx="30" cy="29" r="3" fill="#C49B45"/>
+              <line x1="12" y1="13" x2="18" y2="18" stroke="#C49B45" stroke-width="2.2"/>
+              <line x1="28" y1="13" x2="22" y2="18" stroke="#C49B45" stroke-width="2.2"/>
+              <line x1="12" y1="27" x2="18" y2="22" stroke="#C49B45" stroke-width="2.2"/>
+              <line x1="28" y1="27" x2="22" y2="22" stroke="#C49B45" stroke-width="2.2"/>
+            </svg>
+            <h2 class="mat-card-title">Bioquímica das<br />Macromoléculas</h2>
+          </div>
+          <div class="card-body mat-card-body">
+            <ul class="mat-list">
+              <li><span class="mat-dot">✦</span><span>Carboidratos, lipídeos e proteínas</span></li>
+              <li><span class="mat-dot">✦</span><span>Enzimas e ácidos nucleicos</span></li>
+              <li><span class="mat-dot">✦</span><span>Estrutura e funções biológicas</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 8. BIOQUÍMICA DO METABOLISMO -->
+        <article class="info-card interactive-card mat-card">
+          <div class="card-header mat-card-header">
+            <!-- Ícone Ciclo Metabólico / Engrenagem -->
+            <svg class="card-header-icon mat-card-icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <circle cx="20" cy="20" r="9" stroke="#C49B45" stroke-width="2.5"/>
+              <circle cx="20" cy="20" r="3.5" fill="#C49B45"/>
+              <path d="M20 6V10M20 30V34M6 20H10M30 20H34M10.5 10.5L13.5 13.5M26.5 26.5L29.5 29.5M29.5 10.5L26.5 13.5M13.5 26.5L10.5 29.5" stroke="#C49B45" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+            <h2 class="mat-card-title">Bioquímica do<br />Metabolismo</h2>
+          </div>
+          <div class="card-body mat-card-body">
+            <ul class="mat-list">
+              <li><span class="mat-dot">✦</span><span>Glicólise, Ciclo de Krebs e ATP</span></li>
+              <li><span class="mat-dot">✦</span><span>Vias catabólicas e anabólicas</span></li>
+              <li><span class="mat-dot">✦</span><span>Regulação metabólica celular</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 9. BIOMORFOLOGIA -->
+        <article class="info-card interactive-card mat-card">
+          <div class="card-header mat-card-header">
+            <!-- Ícone Tecido Celular / Histologia -->
+            <svg class="card-header-icon mat-card-icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <rect x="6" y="10" width="28" height="20" rx="4" stroke="#C49B45" stroke-width="2.2"/>
+              <line x1="6" y1="20" x2="34" y2="20" stroke="#C49B45" stroke-width="1.8"/>
+              <line x1="15" y1="10" x2="15" y2="30" stroke="#C49B45" stroke-width="1.8"/>
+              <line x1="25" y1="10" x2="25" y2="30" stroke="#C49B45" stroke-width="1.8"/>
+              <circle cx="10.5" cy="15" r="1.5" fill="#C49B45"/>
+              <circle cx="20" cy="15" r="1.5" fill="#C49B45"/>
+              <circle cx="29.5" cy="15" r="1.5" fill="#C49B45"/>
+              <circle cx="10.5" cy="25" r="1.5" fill="#C49B45"/>
+              <circle cx="20" cy="25" r="1.5" fill="#C49B45"/>
+              <circle cx="29.5" cy="25" r="1.5" fill="#C49B45"/>
+            </svg>
+            <h2 class="mat-card-title">Biomorfologia</h2>
+          </div>
+          <div class="card-body mat-card-body">
+            <ul class="mat-list">
+              <li><span class="mat-dot">✦</span><span>Histologia e anatomia celular</span></li>
+              <li><span class="mat-dot">✦</span><span>Tecidos e diferenciação celular</span></li>
+              <li><span class="mat-dot">✦</span><span>Organização morfofuncional</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 10. BIOLOGIA MOLECULAR -->
+        <article class="info-card interactive-card mat-card">
+          <div class="card-header mat-card-header">
+            <svg class="card-header-icon mat-card-icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <g transform="rotate(35 20 20)">
+                <path d="M12 4C12 14 28 15 28 20C28 25 12 26 12 36" stroke="#C49B45" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M28 4C28 14 12 15 12 20C12 25 28 26 28 36" stroke="#C49B45" stroke-width="2.5" stroke-linecap="round"/>
+                <line x1="14" y1="9" x2="26" y2="9" stroke="#C49B45" stroke-width="2"/>
+                <line x1="14" y1="31" x2="26" y2="31" stroke="#C49B45" stroke-width="2"/>
+              </g>
+            </svg>
+            <h2 class="mat-card-title">Biologia Molecular</h2>
+          </div>
+          <div class="card-body mat-card-body">
+            <ul class="mat-list">
+              <li><span class="mat-dot">✦</span><span>Replicação e transcrição gênica</span></li>
+              <li><span class="mat-dot">✦</span><span>Técnicas de PCR e clonagem</span></li>
+              <li><span class="mat-dot">✦</span><span>Engenharia genética e biotecnologia</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 11. PROCESSOS PATOLÓGICOS -->
+        <article class="info-card interactive-card mat-card">
+          <div class="card-header mat-card-header">
+            <!-- Ícone Escudo Médico / Patologia -->
+            <svg class="card-header-icon mat-card-icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M20 6L8 11V20C8 27.5 13.2 33.8 20 35C26.8 33.8 32 27.5 32 20V11L20 6Z" stroke="#C49B45" stroke-width="2.4" stroke-linejoin="round"/>
+              <path d="M20 14V26M14 20H26" stroke="#C49B45" stroke-width="2.6" stroke-linecap="round"/>
+            </svg>
+            <h2 class="mat-card-title">Processos<br />Patológicos</h2>
+          </div>
+          <div class="card-body mat-card-body">
+            <ul class="mat-list">
+              <li><span class="mat-dot">✦</span><span>Lesão, morte celular e inflamação</span></li>
+              <li><span class="mat-dot">✦</span><span>Distúrbios circulatórios e neoplasias</span></li>
+              <li><span class="mat-dot">✦</span><span>Patologia geral e celular</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 12. NEUROCIÊNCIA -->
+        <article class="info-card interactive-card mat-card">
+          <div class="card-header mat-card-header">
+            <!-- Ícone Cérebro / Neurociência -->
+            <svg class="card-header-icon mat-card-icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M19 9C14 9 10 12.5 10 17C10 18.5 10.5 19.8 11.3 21C10.5 22.2 10 23.6 10 25C10 29 13.5 32 18 32H19V9Z" stroke="#C49B45" stroke-width="2.2" stroke-linejoin="round"/>
+              <path d="M21 9C26 9 30 12.5 30 17C30 18.5 29.5 19.8 28.7 21C29.5 22.2 30 23.6 30 25C30 29 26.5 32 22 32H21V9Z" stroke="#C49B45" stroke-width="2.2" stroke-linejoin="round"/>
+              <path d="M14 16C16 16 17 18 15 20M26 16C24 16 23 18 25 20M14 25C16 24 17 26 16 28M26 25C24 24 23 26 24 28" stroke="#C49B45" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+            <h2 class="mat-card-title">Neurociência</h2>
+          </div>
+          <div class="card-body mat-card-body">
+            <ul class="mat-list">
+              <li><span class="mat-dot">✦</span><span>Sistema nervoso e sinapses</span></li>
+              <li><span class="mat-dot">✦</span><span>Neurotransmissores e circuitos</span></li>
+              <li><span class="mat-dot">✦</span><span>Funções cognitivas e motoras</span></li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= SEÇÃO CTA WHATSAPP ================= -->
+    <section class="cta-section">
+      <!-- Átomo decorativo à esquerda -->
+      <svg class="atom-decor" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+        <ellipse cx="60" cy="60" rx="50" ry="18" transform="rotate(-30 60 60)" stroke="#1E3524" stroke-width="2.2"/>
+        <ellipse cx="60" cy="60" rx="50" ry="18" transform="rotate(30 60 60)" stroke="#1E3524" stroke-width="2.2"/>
+        <ellipse cx="60" cy="60" rx="50" ry="18" transform="rotate(90 60 60)" stroke="#1E3524" stroke-width="2.2"/>
+        <circle cx="60" cy="60" r="6" fill="#1E3524"/>
+        <circle cx="22" cy="38" r="4" fill="#1E3524"/>
+        <circle cx="96" cy="82" r="4" fill="#1E3524"/>
+      </svg>
+
+      <div class="container cta-wrapper">
+        <div class="cta-pill-box mat-cta-pill">
+          <svg class="cta-left-stars" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <path d="M14 4L16 11L23 13L16 15L14 22L12 15L5 13L12 11L14 4Z" fill="#1E3524"/>
+            <path d="M27 20L28.5 25L33.5 26.5L28.5 28L27 33L25.5 28L20.5 26.5L25.5 25L27 20Z" fill="#1E3524"/>
+          </svg>
+
+          <div class="cta-heading-wrap">
+            <h2>Se interessou por alguma matéria?</h2>
+            <svg class="cta-bolt" viewBox="0 0 28 36" fill="none" aria-hidden="true">
+              <path d="M17 3L5 20H15L11 33L23 16H13L17 3Z" fill="#C49B45" stroke="#1E3524" stroke-width="2" stroke-linejoin="round"/>
+            </svg>
+          </div>
+
+          <p class="cta-sub">Entre em contato:</p>
+
+          <button
+            type="button"
+            id="whatsappBtn"
+            class="whatsapp-btn"
+            data-message="Olá, Malu! Vi a lista de matérias no site e gostaria de agendar uma aula."
+          >
+            <svg class="wa-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <path
+                d="M16 3C8.82 3 3 8.82 3 16C3 18.3 3.6 20.46 4.65 22.34L3 29L9.86 27.39C11.67 28.35 13.77 28.9 16 28.9C23.18 28.9 29 23.08 29 15.9C29 8.72 23.18 3 16 3Z"
+                stroke="#E9E5D8"
+                stroke-width="2.2"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M12.2 10.8C11.9 10.1 11.6 10.1 11.3 10.1H10.5C10.2 10.1 9.7 10.2 9.3 10.7C8.9 11.2 7.8 12.2 7.8 14.3C7.8 16.4 9.3 18.4 9.5 18.7C9.7 19 12.4 23.3 16.7 25C20.2 26.4 20.9 26.1 21.7 26C22.5 25.9 24.2 25 24.5 24C24.8 23 24.8 22.2 24.7 22C24.6 21.8 24.3 21.7 23.8 21.5C23.3 21.2 21.2 20.2 20.8 20.1C20.4 19.9 20.1 19.9 19.8 20.3C19.5 20.8 18.7 21.7 18.4 22C18.1 22.3 17.9 22.3 17.4 22.1C16.9 21.8 15.3 21.3 13.4 19.6C11.9 18.3 10.9 16.7 10.6 16.2C10.3 15.7 10.6 15.4 10.8 15.2C11 15 11.3 14.6 11.5 14.3C11.7 14 11.8 13.8 12 13.5C12.2 13.2 12.1 12.9 12 12.7C11.9 12.5 11.1 10.5 12.2 10.8Z"
+                fill="#E9E5D8"
+              />
+            </svg>
+            <span>WhatsApp Business</span>
+            <span class="wa-chevron">›</span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <svg class="footer-labware" viewBox="0 0 90 70" fill="none" aria-hidden="true">
+        <path d="M24 10H38M27 10V24L12 56C11 58.5 12.8 61 15.5 61H46.5C49.2 61 51 58.5 49.8 56L35 24V10" stroke="#C49B45" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M18 45H44" stroke="#C49B45" stroke-width="2" stroke-dasharray="3 3"/>
+        <circle cx="28" cy="52" r="2" fill="#C49B45"/>
+        <circle cx="35" cy="49" r="1.5" fill="#C49B45"/>
+        <rect x="60" y="14" width="14" height="47" rx="7" stroke="#C49B45" stroke-width="2.2"/>
+        <line x1="57" y1="14" x2="77" y2="14" stroke="#C49B45" stroke-width="2.2" stroke-linecap="round"/>
+        <line x1="60" y1="34" x2="74" y2="34" stroke="#C49B45" stroke-width="2"/>
+      </svg>
+
+      <p class="footer-quote">Estude com confiança. Conquiste seus objetivos!</p>
+
+      <div class="footer-right-art" aria-hidden="true">
+        <svg viewBox="0 0 220 75" fill="none">
+          <path
+            d="M34 32C34 22 22 18 16 25C10 32 16 44 34 57C52 44 58 32 52 25C46 18 34 22 34 32Z"
+            stroke="#C49B45"
+            stroke-width="2.2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <path
+            d="M34 57C55 62 72 36 96 42C116 47 125 60 144 52"
+            stroke="#C49B45"
+            stroke-width="2"
+            stroke-linecap="round"
+          />
+          <g stroke="#7D8C78" stroke-width="1.8">
+            <polygon points="165,12 184,23 184,45 165,56 146,45 146,23"/>
+            <polygon points="184,23 203,12 220,22 220,44 203,55 184,45"/>
+            <line x1="165" y1="56" x2="165" y2="72"/>
+            <line x1="203" y1="55" x2="203" y2="72"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/script.js"></script>
+</body>
+</html>

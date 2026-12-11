@@ -1,0 +1,1111 @@
+/* =========================================================
+   VARIÁVEIS DE IDENTIDADE VISUAL (PALETA E TIPOGRAFIA EXATAS)
+   ========================================================= */
+:root {
+  --bg-cream: #F6F4EC;
+  --bg-pill-beige: #EAE6D7;
+  --bg-card: #FAF9F3;
+  --green-dark: #1E3524;
+  --green-dark-hover: #27442F;
+  --green-muted: #536652;
+  --gold-accent: #C49B45;
+  --border-olive: #B9B59E;
+  --text-dark: #1D261F;
+  --text-muted: #4A544C;
+
+  --font-serif: 'Fraunces', Georgia, serif;
+  --font-cursive: 'Caveat', cursive;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --container-max: 1140px;
+  --radius-card: 18px;
+}
+
+/* =========================================================
+   RESET E BASE
+   ========================================================= */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-cream);
+  color: var(--text-dark);
+  font-family: var(--font-sans);
+  line-height: 1.5;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* =========================================================
+   HEADER / NAVBAR
+   ========================================================= */
+.navbar {
+  background-color: var(--bg-cream);
+  border-bottom: 2px solid var(--green-dark);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 84px;
+  gap: 16px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.brand-dna {
+  width: 34px;
+  height: 46px;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 0.95rem;
+  line-height: 1.1;
+  color: var(--green-dark);
+}
+
+.brand-line-star {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.inline-sparkle {
+  width: 13px;
+  height: 13px;
+}
+
+.nav-divider {
+  width: 1.5px;
+  height: 42px;
+  background-color: var(--green-dark);
+  opacity: 0.75;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.nav-link {
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--text-dark);
+  padding: 8px 14px;
+  border-radius: 999px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+  text-align: center;
+}
+
+.nav-link:hover {
+  background-color: var(--bg-pill-beige);
+}
+
+.nav-link.active {
+  background-color: var(--green-dark);
+  color: var(--bg-cream);
+  font-weight: 600;
+  padding: 8px 20px;
+}
+
+.nav-multiline {
+  line-height: 1.2;
+  font-size: 0.85rem;
+}
+
+.caret {
+  font-size: 0.75rem;
+  margin-left: 2px;
+}
+
+.header-cap svg {
+  width: 48px;
+  height: 36px;
+  display: block;
+}
+
+.mobile-menu-btn {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 38px;
+  height: 38px;
+  background: transparent;
+  border: 1.5px solid var(--green-dark);
+  border-radius: 8px;
+  padding: 0 8px;
+  cursor: pointer;
+}
+
+.mobile-menu-btn span {
+  display: block;
+  height: 2px;
+  width: 100%;
+  background-color: var(--green-dark);
+  border-radius: 2px;
+}
+
+/* =========================================================
+   HERO SECTION (COM RESPIRO CONFORTÁVEL PARA ROLAGEM)
+   ========================================================= */
+.hero-section {
+  position: relative;
+  padding: 56px 0 48px;
+}
+
+.hero-left-blob {
+  position: absolute;
+  left: -90px;
+  top: 40px;
+  width: 165px;
+  height: 290px;
+  background-color: #DFDDD0;
+  border-radius: 0 180px 180px 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hero-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 32px;
+}
+
+.hero-title {
+  font-family: var(--font-serif);
+  font-weight: 800;
+  font-size: clamp(2.6rem, 5vw, 4.15rem);
+  line-height: 1.04;
+  color: var(--green-dark);
+  letter-spacing: -0.02em;
+}
+
+.title-with-sparkles {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sparkle-cluster {
+  display: inline-flex;
+  align-items: flex-start;
+  position: relative;
+  width: 44px;
+  height: 44px;
+}
+
+.sp-main {
+  width: 34px;
+  height: 34px;
+  margin-top: 8px;
+}
+
+.sp-sub {
+  width: 18px;
+  height: 18px;
+  margin-left: -6px;
+}
+
+.hero-subtitle-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-top: 6px;
+}
+
+.hero-cursive {
+  font-family: var(--font-cursive);
+  font-size: clamp(2.4rem, 4.2vw, 3.5rem);
+  font-weight: 600;
+  color: var(--green-dark);
+  line-height: 1.1;
+}
+
+.sp-floating {
+  width: 26px;
+  height: 26px;
+  margin-top: 10px;
+}
+
+.hero-description {
+  margin-top: 16px;
+  font-size: clamp(1.05rem, 1.4vw, 1.22rem);
+  color: var(--text-dark);
+  line-height: 1.45;
+}
+
+.hero-description strong {
+  font-weight: 700;
+  color: var(--green-dark);
+}
+
+.hero-illustration {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-illustration svg {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+}
+
+/* =========================================================
+   CARDS: VALORES, PACOTES E HORÁRIOS
+   ========================================================= */
+.pricing-section {
+  padding: 28px 0 44px;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+  align-items: stretch;
+}
+
+.info-card {
+  background-color: var(--bg-card);
+  border: 1.5px solid var(--border-olive);
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 6px 18px rgba(30, 53, 36, 0.04);
+  /* Transição suave controlada em conjunto com o JS onHover */
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.28s ease;
+  will-change: transform;
+}
+
+/* Classe ativada via JavaScript no evento mouseenter/mouseleave */
+.info-card.is-hovered {
+  border-color: var(--green-dark);
+  box-shadow: 0 16px 32px rgba(30, 53, 36, 0.14);
+}
+
+.card-header {
+  background-color: var(--green-dark);
+  color: var(--bg-cream);
+  padding: 15px 22px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.card-header-icon {
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+}
+
+.card-header h2 {
+  font-family: var(--font-serif);
+  font-size: 1.45rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.card-body {
+  padding: 24px 22px 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex: 1;
+  gap: 22px;
+}
+
+.sparkle-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.sparkle-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.98rem;
+  line-height: 1.42;
+  color: var(--text-dark);
+}
+
+.schedule-list li {
+  font-size: 1.04rem;
+}
+
+.bullet-star {
+  color: var(--gold-accent);
+  font-size: 1.15rem;
+  line-height: 1.2;
+  flex-shrink: 0;
+}
+
+/* Caixinha inferior dos cards Valores e Horários */
+.card-note-box {
+  border: 1.2px solid var(--border-olive);
+  border-radius: 12px;
+  padding: 13px 15px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background-color: var(--bg-cream);
+  font-size: 0.9rem;
+  line-height: 1.38;
+}
+
+.info-circle-icon {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 1.8px solid var(--green-dark);
+  color: var(--green-dark);
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-style: italic;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.calendar-mini-icon {
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+}
+
+/* Destaque inferior do card Pacotes */
+.card-highlight-pill {
+  background-color: var(--bg-pill-beige);
+  border-radius: 12px;
+  padding: 14px 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+  line-height: 1.35;
+}
+
+.pill-star {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+.accent-rays-right {
+  width: 20px;
+  height: 28px;
+  flex-shrink: 0;
+}
+
+/* =========================================================
+   FAIXA DE DESCONTO + 3 MINI CARDS
+   ========================================================= */
+.benefits-section {
+  padding: 16px 0 48px;
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 24px;
+  align-items: stretch;
+}
+
+.discount-banner {
+  background-color: var(--bg-pill-beige);
+  border: 1.2px solid var(--border-olive);
+  border-radius: 22px;
+  padding: 22px 28px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.discount-badge-wrap {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.accent-rays-left {
+  width: 20px;
+  height: 32px;
+}
+
+.discount-circle {
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  background-color: var(--green-dark);
+  color: var(--bg-cream);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 8px;
+}
+
+.discount-number {
+  font-family: var(--font-sans);
+  font-weight: 800;
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.discount-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  margin-top: 3px;
+}
+
+.discount-headline {
+  font-size: 1.18rem;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.discount-sub {
+  font-size: 0.96rem;
+  color: var(--text-muted);
+  margin: 2px 0 6px;
+}
+
+.discount-cta {
+  font-size: 1.32rem;
+  font-weight: 700;
+  color: var(--green-dark);
+}
+
+.underline-hand {
+  position: relative;
+  display: inline-block;
+}
+
+.underline-hand::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 100%;
+  height: 3px;
+  background-color: var(--green-dark);
+  border-radius: 4px;
+  transform: rotate(-1deg);
+}
+
+.mini-cards-group {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.mini-card {
+  background-color: var(--bg-card);
+  border: 1.3px solid var(--border-olive);
+  border-radius: 16px;
+  padding: 18px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 10px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--text-dark);
+  transition: transform 0.22s ease, border-color 0.22s ease, background-color 0.22s ease;
+}
+
+.mini-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--green-dark);
+  background-color: var(--bg-pill-beige);
+}
+
+.mini-card svg {
+  width: 34px;
+  height: 34px;
+}
+
+/* =========================================================
+   CTA WHATSAPP BUSINESS
+   ========================================================= */
+.cta-section {
+  position: relative;
+  padding: 20px 0 64px;
+}
+
+.atom-decor {
+  position: absolute;
+  left: 2%;
+  bottom: 18px;
+  width: 115px;
+  height: 115px;
+  opacity: 0.85;
+  pointer-events: none;
+}
+
+.cta-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.cta-pill-box {
+  background-color: var(--bg-pill-beige);
+  border-radius: 999px;
+  padding: 28px 64px 32px;
+  text-align: center;
+  max-width: 560px;
+  width: 100%;
+  position: relative;
+  z-index: 1;
+}
+
+.cta-heading-wrap {
+  display: inline-flex;
+  align-items: center;
+  position: relative;
+}
+
+.cta-heading-wrap h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(1.9rem, 3.2vw, 2.5rem);
+  font-weight: 800;
+  color: var(--green-dark);
+  line-height: 1.1;
+}
+
+.cta-burst {
+  width: 28px;
+  height: 28px;
+  margin-left: 6px;
+  margin-top: -18px;
+}
+
+.cta-sub {
+  font-size: 1.08rem;
+  font-weight: 600;
+  color: var(--text-dark);
+  margin: 6px 0 18px;
+}
+
+.whatsapp-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background-color: var(--green-dark);
+  color: var(--bg-cream);
+  font-family: var(--font-sans);
+  font-size: 1.05rem;
+  font-weight: 600;
+  padding: 13px 28px;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(30, 53, 36, 0.22);
+  transition: transform 0.22s ease, background-color 0.22s ease, box-shadow 0.22s ease;
+}
+
+.whatsapp-btn:hover {
+  background-color: var(--green-dark-hover);
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 12px 24px rgba(30, 53, 36, 0.28);
+}
+
+.whatsapp-btn:active {
+  transform: translateY(0);
+}
+
+.wa-icon {
+  width: 24px;
+  height: 24px;
+}
+
+.wa-chevron {
+  font-size: 1.35rem;
+  line-height: 1;
+  margin-left: 4px;
+}
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+.site-footer {
+  background-color: var(--green-dark);
+  color: var(--bg-cream);
+  padding: 18px 0;
+  overflow: hidden;
+}
+
+.footer-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.footer-labware {
+  width: 84px;
+  height: 64px;
+  flex-shrink: 0;
+}
+
+.footer-quote {
+  font-family: var(--font-cursive);
+  font-size: clamp(1.55rem, 2.8vw, 2.15rem);
+  text-align: center;
+  color: var(--bg-cream);
+  letter-spacing: 0.01em;
+}
+
+.footer-right-art svg {
+  width: 195px;
+  height: 68px;
+  display: block;
+}
+
+/* =========================================================
+   RESPONSIVIDADE (TABLET E MOBILE)
+   ========================================================= */
+@media (max-width: 992px) {
+  .nav-divider,
+  .header-cap {
+    display: none;
+  }
+
+  .mobile-menu-btn {
+    display: flex;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 84px;
+    left: 0;
+    right: 0;
+    background-color: var(--bg-cream);
+    border-bottom: 2px solid var(--green-dark);
+    flex-direction: column;
+    padding: 18px 24px 24px;
+    gap: 10px;
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-link {
+    width: 100%;
+    text-align: center;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .title-with-sparkles,
+  .hero-subtitle-wrapper {
+    justify-content: center;
+  }
+
+  .cards-grid {
+    grid-template-columns: 1fr;
+    max-width: 520px;
+    margin: 0 auto;
+  }
+
+  .benefits-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .atom-decor {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .discount-banner {
+    flex-direction: column;
+    text-align: center;
+    padding: 24px 20px;
+  }
+
+  .mini-cards-group {
+    grid-template-columns: 1fr;
+  }
+
+  .cta-pill-box {
+    border-radius: 28px;
+    padding: 26px 20px;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* =========================================================
+   PÁGINA: REFORÇO ENSINO MÉDIO E FUNDAMENTAL
+   ========================================================= */
+.em-hero-section {
+  position: relative;
+  padding: 58px 0 44px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.em-blob-left {
+  position: absolute;
+  left: -110px;
+  top: 25px;
+  width: 240px;
+  height: 290px;
+  background-color: #DFDDD0;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.em-blob-right {
+  position: absolute;
+  right: -110px;
+  top: 15px;
+  width: 250px;
+  height: 310px;
+  background-color: #DFDDD0;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.em-chem-left {
+  position: absolute;
+  left: 3%;
+  bottom: 8px;
+  width: 96px;
+  height: 112px;
+  opacity: 0.75;
+  pointer-events: none;
+}
+
+.em-chem-right {
+  position: absolute;
+  right: 4%;
+  top: 18px;
+  width: 105px;
+  height: 115px;
+  opacity: 0.75;
+  pointer-events: none;
+}
+
+.em-mini-dna {
+  position: absolute;
+  right: 3%;
+  bottom: 24px;
+  width: 36px;
+  height: 62px;
+  opacity: 0.8;
+  pointer-events: none;
+}
+
+.em-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 780px;
+}
+
+.em-star-top-right {
+  position: absolute;
+  right: 12%;
+  top: -22px;
+  width: 22px;
+  height: 22px;
+}
+
+.em-star-left {
+  position: absolute;
+  left: 8%;
+  top: 44px;
+  width: 18px;
+  height: 18px;
+}
+
+.em-star-bottom {
+  position: absolute;
+  left: 19%;
+  bottom: -14px;
+  width: 22px;
+  height: 22px;
+}
+
+.em-title-row {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+}
+
+.em-title-atom {
+  width: 54px;
+  height: 54px;
+  flex-shrink: 0;
+}
+
+.em-hero-title {
+  font-family: var(--font-serif);
+  font-weight: 800;
+  font-size: clamp(2.5rem, 5.2vw, 4.1rem);
+  line-height: 1.06;
+  color: var(--green-dark);
+  letter-spacing: -0.02em;
+}
+
+.em-cursive-row {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.em-hero-cursive {
+  font-family: var(--font-cursive);
+  font-size: clamp(2.1rem, 4.2vw, 3.25rem);
+  font-weight: 600;
+  color: var(--green-dark);
+  line-height: 1.12;
+}
+
+.em-hero-desc {
+  margin-top: 14px;
+  font-size: clamp(1.05rem, 1.45vw, 1.24rem);
+  color: var(--text-dark);
+}
+
+.em-hero-desc strong {
+  color: var(--green-dark);
+  font-weight: 700;
+}
+
+/* Grade de 5 Cards (3 em cima + 2 centralizados embaixo) */
+.em-subjects-section {
+  padding: 20px 0 44px;
+}
+
+.em-cards-row-top {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 26px;
+}
+
+.em-cards-row-bottom {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 360px));
+  justify-content: center;
+  gap: 26px;
+}
+
+.em-card-icon {
+  width: 36px;
+  height: 36px;
+}
+
+.em-card-title {
+  font-family: var(--font-serif);
+  font-size: 1.26rem !important;
+  font-weight: 700;
+  line-height: 1.18;
+}
+
+.em-card-subtitle {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--bg-pill-beige);
+  margin-top: 2px;
+}
+
+/* Detalhes específicos do CTA nesta página (raio e estrelinhas laterais) */
+.cta-bolt {
+  width: 24px;
+  height: 32px;
+  margin-left: 8px;
+}
+
+.cta-left-stars {
+  position: absolute;
+  left: -42px;
+  bottom: 14px;
+  width: 34px;
+  height: 34px;
+}
+
+@media (max-width: 992px) {
+  .em-cards-row-top {
+    grid-template-columns: 1fr;
+    max-width: 480px;
+    margin: 0 auto 22px;
+  }
+
+  .em-cards-row-bottom {
+    grid-template-columns: 1fr;
+    max-width: 480px;
+    margin: 0 auto;
+  }
+
+  .em-chem-left,
+  .em-chem-right,
+  .em-mini-dna,
+  .cta-left-stars {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .em-title-atom {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+/* =========================================================
+   PÁGINA: NOSSAS MATÉRIAS (GRADE 4x3 DE DISCIPLINAS)
+   ========================================================= */
+.mat-section {
+  padding: 18px 0 46px;
+}
+
+.mat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.mat-card {
+  border-radius: 16px;
+}
+
+.mat-card-header {
+  padding: 13px 16px;
+  gap: 11px;
+  min-height: 66px;
+}
+
+.mat-card-icon {
+  width: 30px;
+  height: 30px;
+}
+
+.mat-card-title {
+  font-family: var(--font-serif);
+  font-size: 1.08rem !important;
+  font-weight: 700;
+  line-height: 1.16;
+}
+
+.mat-card-body {
+  padding: 16px 16px 18px;
+}
+
+.mat-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.mat-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 0.85rem;
+  line-height: 1.35;
+  color: var(--text-dark);
+}
+
+.mat-dot {
+  color: var(--gold-accent);
+  font-size: 0.9rem;
+  line-height: 1.25;
+  flex-shrink: 0;
+}
+
+/* Ajuste na pílula do CTA para o título mais longo */
+.mat-cta-pill {
+  max-width: 720px;
+  padding: 28px 48px 32px;
+}
+
+.mat-cta-pill .cta-heading-wrap h2 {
+  font-size: clamp(1.65rem, 2.8vw, 2.2rem);
+}
+
+@media (max-width: 1080px) {
+  .mat-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .mat-grid {
+    grid-template-columns: 1fr;
+    max-width: 420px;
+  }
+
+  .mat-cta-pill {
+    padding: 26px 22px;
+  }
+}
