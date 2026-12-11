@@ -102,7 +102,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const scheduleSyncStatus = document.getElementById('scheduleSyncStatus');
 
   const FALLBACK_AGENDA_DATA = [
-    ['Horário', 'Seg 14/12', 'Ter 15/12', 'Qua 16/12', 'Qui 17/12', 'Sex 18/12', 'Sáb 19/12'],
+    ['Horário', 'Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb'],
     ['08:00', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível'],
     ['09:00', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível'],
     ['10:00', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível'],

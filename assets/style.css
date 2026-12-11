@@ -1,28 +1,19 @@
 /* =========================================================
-   VARIÁVEIS DE IDENTIDADE VISUAL (PALETA E TIPOGRAFIA EXATAS)
+   1. VARIÁVEIS DE TIPOGRAFIA E LAYOUT
    ========================================================= */
 :root {
-  --bg-cream: #F6F4EC;
-  --bg-pill-beige: #EAE6D7;
-  --bg-card: #FAF9F3;
-  --green-dark: #1E3524;
-  --green-dark-hover: #27442F;
-  --green-muted: #536652;
-  --gold-accent: #C49B45;
-  --border-olive: #B9B59E;
-  --text-dark: #1D261F;
-  --text-muted: #4A544C;
-
   --font-serif: 'Fraunces', Georgia, serif;
   --font-cursive: 'Caveat', cursive;
   --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
 
   --container-max: 1140px;
   --radius-card: 18px;
+  --transition-card: 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 0.2s ease;
 }
 
 /* =========================================================
-   RESET E BASE
+   2. RESET E BASE
    ========================================================= */
 *,
 *::before,
@@ -37,8 +28,8 @@ html {
 }
 
 body {
-  background-color: var(--bg-cream);
-  color: var(--text-dark);
+  background-color: #F6F4EC;
+  color: #1D261F;
   font-family: var(--font-sans);
   line-height: 1.5;
   overflow-x: hidden;
@@ -62,11 +53,54 @@ ul {
 }
 
 /* =========================================================
-   HEADER / NAVBAR
+   3. TIPOGRAFIA COMPARTILHADA E DECORAÇÕES REUTILIZÁVEIS
+   ========================================================= */
+.hero-title,
+.em-hero-title,
+.about-title,
+.contact-hero-title,
+.schedule-title {
+  font-family: var(--font-serif);
+  font-weight: 800;
+  line-height: 1.05;
+  color: #1E3524;
+  letter-spacing: -0.02em;
+}
+
+.hero-cursive,
+.em-hero-cursive,
+.about-cursive,
+.schedule-cursive {
+  font-family: var(--font-cursive);
+  font-weight: 600;
+  color: #1E3524;
+  line-height: 1.1;
+}
+
+.hero-left-blob,
+.em-blob-left,
+.em-blob-right,
+.about-blob-left,
+.about-blob-right {
+  position: absolute;
+  background-color: #DFDDD0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.em-blob-left,
+.em-blob-right,
+.about-blob-left,
+.about-blob-right {
+  border-radius: 50%;
+}
+
+/* =========================================================
+   4. HEADER / NAVBAR
    ========================================================= */
 .navbar {
-  background-color: var(--bg-cream);
-  border-bottom: 2px solid var(--green-dark);
+  background-color: #F6F4EC;
+  border-bottom: 2px solid #1E3524;
   position: sticky;
   top: 0;
   z-index: 100;
@@ -99,7 +133,7 @@ ul {
   font-weight: 700;
   font-size: 0.95rem;
   line-height: 1.1;
-  color: var(--green-dark);
+  color: #1E3524;
 }
 
 .brand-line-star {
@@ -116,7 +150,7 @@ ul {
 .nav-divider {
   width: 1px;
   height: 42px;
-  background-color: var(--green-dark);
+  background-color: #1E3524;
   opacity: 0.75;
 }
 
@@ -129,20 +163,20 @@ ul {
 .nav-link {
   font-size: 0.92rem;
   font-weight: 500;
-  color: var(--text-dark);
+  color: #1D261F;
   padding: 8px 14px;
   border-radius: 999px;
-  transition: background-color 0.2s ease, color 0.2s ease;
+  transition: background-color var(--transition-fast), color var(--transition-fast);
   text-align: center;
 }
 
 .nav-link:hover {
-  background-color: var(--bg-pill-beige);
+  background-color: #EAE6D7;
 }
 
 .nav-link.active {
-  background-color: var(--green-dark);
-  color: var(--bg-cream);
+  background-color: #1E3524;
+  color: #F6F4EC;
   font-weight: 600;
   padding: 8px 20px;
 }
@@ -171,7 +205,7 @@ ul {
   width: 38px;
   height: 38px;
   background: transparent;
-  border: 1.5px solid var(--green-dark);
+  border: 1.5px solid #1E3524;
   border-radius: 8px;
   padding: 0 8px;
   cursor: pointer;
@@ -181,157 +215,37 @@ ul {
   display: block;
   height: 2px;
   width: 100%;
-  background-color: var(--green-dark);
+  background-color: #1E3524;
   border-radius: 2px;
 }
 
 /* =========================================================
-   HERO SECTION (COM RESPIRO CONFORTÁVEL PARA ROLAGEM)
+   5. COMPONENTE GLOBAL: CARDS INTERATIVOS
    ========================================================= */
-.hero-section {
-  position: relative;
-  padding: 56px 0 48px;
-}
-
-.hero-left-blob {
-  position: absolute;
-  left: -90px;
-  top: 40px;
-  width: 165px;
-  height: 290px;
-  background-color: #DFDDD0;
-  border-radius: 0 180px 180px 0;
-  pointer-events: none;
-  z-index: 0;
-}
-
-.hero-grid {
-  position: relative;
-  z-index: 1;
-  display: grid;
-  grid-template-columns: 1.05fr 0.95fr;
-  align-items: center;
-  gap: 32px;
-}
-
-.hero-title {
-  font-family: var(--font-serif);
-  font-weight: 800;
-  font-size: clamp(2.6rem, 5vw, 4.15rem);
-  line-height: 1.04;
-  color: var(--green-dark);
-  letter-spacing: -0.02em;
-}
-
-.title-with-sparkles {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-}
-
-.sparkle-cluster {
-  display: inline-flex;
-  align-items: flex-start;
-  position: relative;
-  width: 44px;
-  height: 44px;
-}
-
-.sp-main {
-  width: 34px;
-  height: 34px;
-  margin-top: 8px;
-}
-
-.sp-sub {
-  width: 18px;
-  height: 18px;
-  margin-left: -6px;
-}
-
-.hero-subtitle-wrapper {
-  display: flex;
-  align-items: center;
-  gap: 24px;
-  margin-top: 6px;
-}
-
-.hero-cursive {
-  font-family: var(--font-cursive);
-  font-size: clamp(2.4rem, 4.2vw, 3.5rem);
-  font-weight: 600;
-  color: var(--green-dark);
-  line-height: 1.1;
-}
-
-.sp-floating {
-  width: 26px;
-  height: 26px;
-  margin-top: 10px;
-}
-
-.hero-description {
-  margin-top: 16px;
-  font-size: clamp(1.05rem, 1.4vw, 1.22rem);
-  color: var(--text-dark);
-  line-height: 1.45;
-}
-
-.hero-description strong {
-  font-weight: 700;
-  color: var(--green-dark);
-}
-
-.hero-illustration {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-
-.hero-illustration svg {
-  width: 100%;
-  max-width: 500px;
-  height: auto;
-}
-
-/* =========================================================
-   CARDS: VALORES, PACOTES E HORÁRIOS
-   ========================================================= */
-.pricing-section {
-  padding: 28px 0 44px;
-}
-
-.cards-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 26px;
-  align-items: stretch;
-}
-
 .info-card {
-  background-color: var(--bg-card);
-  border: 1.5px solid var(--border-olive);
+  background-color: #FAF9F3;
+  border: 1.5px solid #B9B59E;
   border-radius: var(--radius-card);
   overflow: hidden;
   display: flex;
   flex-direction: column;
   box-shadow: 0 6px 18px rgba(30, 53, 36, 0.04);
   /* Transição suave controlada em conjunto com o JS onHover */
-  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
-              box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+  transition: transform var(--transition-card),
+              box-shadow var(--transition-card),
               border-color 0.28s ease;
   will-change: transform;
 }
 
 /* Classe ativada via JavaScript no evento mouseenter/mouseleave */
 .info-card.is-hovered {
-  border-color: var(--green-dark);
+  border-color: #1E3524;
   box-shadow: 0 16px 32px rgba(30, 53, 36, 0.14);
 }
 
 .card-header {
-  background-color: var(--green-dark);
-  color: var(--bg-cream);
+  background-color: #1E3524;
+  color: #F6F4EC;
   padding: 15px 22px;
   display: flex;
   align-items: center;
@@ -372,7 +286,7 @@ ul {
   gap: 10px;
   font-size: 0.98rem;
   line-height: 1.42;
-  color: var(--text-dark);
+  color: #1D261F;
 }
 
 .schedule-list li {
@@ -380,7 +294,7 @@ ul {
 }
 
 .bullet-star {
-  color: var(--gold-accent);
+  color: #C49B45;
   font-size: 1.15rem;
   line-height: 1.2;
   flex-shrink: 0;
@@ -388,13 +302,13 @@ ul {
 
 /* Caixinha inferior dos cards Valores e Horários */
 .card-note-box {
-  border: 1.2px solid var(--border-olive);
+  border: 1.2px solid #B9B59E;
   border-radius: 12px;
   padding: 13px 15px;
   display: flex;
   align-items: center;
   gap: 12px;
-  background-color: var(--bg-cream);
+  background-color: #F6F4EC;
   font-size: 0.9rem;
   line-height: 1.38;
 }
@@ -403,8 +317,8 @@ ul {
   width: 26px;
   height: 26px;
   border-radius: 50%;
-  border: 1.8px solid var(--green-dark);
-  color: var(--green-dark);
+  border: 1.8px solid #1E3524;
+  color: #1E3524;
   font-family: var(--font-serif);
   font-weight: 700;
   font-style: italic;
@@ -422,9 +336,9 @@ ul {
 
 /* Destaque inferior do card Pacotes */
 .card-highlight-pill {
-  background-color: var(--bg-pill-beige);
+  background-color: #EAE6D7;
   border-radius: 12px;
-  padding: 14px 14px;
+  padding: 14px;
   display: flex;
   align-items: center;
   gap: 10px;
@@ -445,8 +359,267 @@ ul {
 }
 
 /* =========================================================
-   FAIXA DE DESCONTO + 3 MINI CARDS
+   6. COMPONENTE GLOBAL: CTA WHATSAPP BUSINESS
    ========================================================= */
+.cta-section {
+  position: relative;
+  padding: 20px 0 64px;
+}
+
+.atom-decor {
+  position: absolute;
+  left: 2%;
+  bottom: 18px;
+  width: 115px;
+  height: 115px;
+  opacity: 0.85;
+  pointer-events: none;
+}
+
+.cta-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.cta-pill-box {
+  background-color: #EAE6D7;
+  border-radius: 999px;
+  padding: 28px 64px 32px;
+  text-align: center;
+  max-width: 560px;
+  width: 100%;
+  position: relative;
+  z-index: 1;
+}
+
+.cta-heading-wrap {
+  display: inline-flex;
+  align-items: center;
+  position: relative;
+}
+
+.cta-heading-wrap h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(1.9rem, 3.2vw, 2.5rem);
+  font-weight: 800;
+  color: #1E3524;
+  line-height: 1.1;
+}
+
+.cta-burst {
+  width: 28px;
+  height: 28px;
+  margin-left: 6px;
+  margin-top: -18px;
+}
+
+.cta-bolt {
+  width: 24px;
+  height: 32px;
+  margin-left: 8px;
+}
+
+.cta-left-stars {
+  position: absolute;
+  left: -42px;
+  bottom: 14px;
+  width: 34px;
+  height: 34px;
+}
+
+.cta-sub {
+  font-size: 1.08rem;
+  font-weight: 600;
+  color: #1D261F;
+  margin: 6px 0 18px;
+}
+
+.whatsapp-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background-color: #1E3524;
+  color: #F6F4EC;
+  font-family: var(--font-sans);
+  font-size: 1.05rem;
+  font-weight: 600;
+  padding: 13px 28px;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(30, 53, 36, 0.22);
+  transition: transform 0.22s ease, background-color 0.22s ease, box-shadow 0.22s ease;
+}
+
+.whatsapp-btn:hover {
+  background-color: #27442F;
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 12px 24px rgba(30, 53, 36, 0.28);
+}
+
+.whatsapp-btn:active {
+  transform: translateY(0);
+}
+
+.wa-icon {
+  width: 24px;
+  height: 24px;
+}
+
+.wa-chevron {
+  font-size: 1.35rem;
+  line-height: 1;
+  margin-left: 4px;
+}
+
+/* =========================================================
+   7. COMPONENTE GLOBAL: FOOTER
+   ========================================================= */
+.site-footer {
+  background-color: #1E3524;
+  color: #F6F4EC;
+  padding: 18px 0;
+  overflow: hidden;
+}
+
+.footer-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.footer-labware {
+  width: 84px;
+  height: 64px;
+  flex-shrink: 0;
+}
+
+.footer-quote {
+  font-family: var(--font-cursive);
+  font-size: clamp(1.55rem, 2.8vw, 2.15rem);
+  text-align: center;
+  color: #F6F4EC;
+  letter-spacing: 0.01em;
+}
+
+.footer-right-art svg {
+  width: 195px;
+  height: 68px;
+  display: block;
+}
+
+/* =========================================================
+   8. PÁGINA INICIAL (HOME): HERO, PRICING E BENEFÍCIOS
+   ========================================================= */
+.hero-section {
+  position: relative;
+  padding: 56px 0 48px;
+}
+
+.hero-left-blob {
+  left: -90px;
+  top: 40px;
+  width: 165px;
+  height: 290px;
+  border-radius: 0 180px 180px 0;
+}
+
+.hero-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 32px;
+}
+
+.hero-title {
+  font-size: clamp(2.6rem, 5vw, 4.15rem);
+  line-height: 1.04;
+}
+
+.title-with-sparkles {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sparkle-cluster {
+  display: inline-flex;
+  align-items: flex-start;
+  position: relative;
+  width: 44px;
+  height: 44px;
+}
+
+.sp-main {
+  width: 34px;
+  height: 34px;
+  margin-top: 8px;
+}
+
+.sp-sub {
+  width: 18px;
+  height: 18px;
+  margin-left: -6px;
+}
+
+.hero-subtitle-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-top: 6px;
+}
+
+.hero-cursive {
+  font-size: clamp(2.4rem, 4.2vw, 3.5rem);
+}
+
+.sp-floating {
+  width: 26px;
+  height: 26px;
+  margin-top: 10px;
+}
+
+.hero-description {
+  margin-top: 16px;
+  font-size: clamp(1.05rem, 1.4vw, 1.22rem);
+  color: #1D261F;
+  line-height: 1.45;
+}
+
+.hero-description strong {
+  font-weight: 700;
+  color: #1E3524;
+}
+
+.hero-illustration {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-illustration svg {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+}
+
+/* Seção dos 3 Cards Principais */
+.pricing-section {
+  padding: 28px 0 44px;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+  align-items: stretch;
+}
+
+/* Faixa de Desconto + 3 Mini Cards */
 .benefits-section {
   padding: 16px 0 48px;
 }
@@ -459,8 +632,8 @@ ul {
 }
 
 .discount-banner {
-  background-color: var(--bg-pill-beige);
-  border: 1.2px solid var(--border-olive);
+  background-color: #EAE6D7;
+  border: 1.2px solid #B9B59E;
   border-radius: 22px;
   padding: 22px 28px;
   display: flex;
@@ -484,8 +657,8 @@ ul {
   width: 112px;
   height: 112px;
   border-radius: 50%;
-  background-color: var(--green-dark);
-  color: var(--bg-cream);
+  background-color: #1E3524;
+  color: #F6F4EC;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -510,19 +683,19 @@ ul {
 .discount-headline {
   font-size: 1.18rem;
   font-weight: 600;
-  color: var(--text-dark);
+  color: #1D261F;
 }
 
 .discount-sub {
   font-size: 0.96rem;
-  color: var(--text-muted);
+  color: #4A544C;
   margin: 2px 0 6px;
 }
 
 .discount-cta {
   font-size: 1.32rem;
   font-weight: 700;
-  color: var(--green-dark);
+  color: #1E3524;
 }
 
 .underline-hand {
@@ -537,7 +710,7 @@ ul {
   bottom: -3px;
   width: 100%;
   height: 3px;
-  background-color: var(--green-dark);
+  background-color: #1E3524;
   border-radius: 4px;
   transform: rotate(-1deg);
 }
@@ -549,8 +722,8 @@ ul {
 }
 
 .mini-card {
-  background-color: var(--bg-card);
-  border: 1.3px solid var(--border-olive);
+  background-color: #FAF9F3;
+  border: 1.3px solid #B9B59E;
   border-radius: 16px;
   padding: 18px 12px;
   display: flex;
@@ -562,14 +735,14 @@ ul {
   font-size: 0.85rem;
   font-weight: 600;
   line-height: 1.3;
-  color: var(--text-dark);
+  color: #1D261F;
   transition: transform 0.22s ease, border-color 0.22s ease, background-color 0.22s ease;
 }
 
 .mini-card:hover {
   transform: translateY(-4px);
-  border-color: var(--green-dark);
-  background-color: var(--bg-pill-beige);
+  border-color: #1E3524;
+  background-color: #EAE6D7;
 }
 
 .mini-card svg {
@@ -578,228 +751,7 @@ ul {
 }
 
 /* =========================================================
-   CTA WHATSAPP BUSINESS
-   ========================================================= */
-.cta-section {
-  position: relative;
-  padding: 20px 0 64px;
-}
-
-.atom-decor {
-  position: absolute;
-  left: 2%;
-  bottom: 18px;
-  width: 115px;
-  height: 115px;
-  opacity: 0.85;
-  pointer-events: none;
-}
-
-.cta-wrapper {
-  display: flex;
-  justify-content: center;
-}
-
-.cta-pill-box {
-  background-color: var(--bg-pill-beige);
-  border-radius: 999px;
-  padding: 28px 64px 32px;
-  text-align: center;
-  max-width: 560px;
-  width: 100%;
-  position: relative;
-  z-index: 1;
-}
-
-.cta-heading-wrap {
-  display: inline-flex;
-  align-items: center;
-  position: relative;
-}
-
-.cta-heading-wrap h2 {
-  font-family: var(--font-serif);
-  font-size: clamp(1.9rem, 3.2vw, 2.5rem);
-  font-weight: 800;
-  color: var(--green-dark);
-  line-height: 1.1;
-}
-
-.cta-burst {
-  width: 28px;
-  height: 28px;
-  margin-left: 6px;
-  margin-top: -18px;
-}
-
-.cta-sub {
-  font-size: 1.08rem;
-  font-weight: 600;
-  color: var(--text-dark);
-  margin: 6px 0 18px;
-}
-
-.whatsapp-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  background-color: var(--green-dark);
-  color: var(--bg-cream);
-  font-family: var(--font-sans);
-  font-size: 1.05rem;
-  font-weight: 600;
-  padding: 13px 28px;
-  border: none;
-  border-radius: 999px;
-  cursor: pointer;
-  box-shadow: 0 8px 20px rgba(30, 53, 36, 0.22);
-  transition: transform 0.22s ease, background-color 0.22s ease, box-shadow 0.22s ease;
-}
-
-.whatsapp-btn:hover {
-  background-color: var(--green-dark-hover);
-  transform: translateY(-2px) scale(1.02);
-  box-shadow: 0 12px 24px rgba(30, 53, 36, 0.28);
-}
-
-.whatsapp-btn:active {
-  transform: translateY(0);
-}
-
-.wa-icon {
-  width: 24px;
-  height: 24px;
-}
-
-.wa-chevron {
-  font-size: 1.35rem;
-  line-height: 1;
-  margin-left: 4px;
-}
-
-/* =========================================================
-   FOOTER
-   ========================================================= */
-.site-footer {
-  background-color: var(--green-dark);
-  color: var(--bg-cream);
-  padding: 18px 0;
-  overflow: hidden;
-}
-
-.footer-content {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-}
-
-.footer-labware {
-  width: 84px;
-  height: 64px;
-  flex-shrink: 0;
-}
-
-.footer-quote {
-  font-family: var(--font-cursive);
-  font-size: clamp(1.55rem, 2.8vw, 2.15rem);
-  text-align: center;
-  color: var(--bg-cream);
-  letter-spacing: 0.01em;
-}
-
-.footer-right-art svg {
-  width: 195px;
-  height: 68px;
-  display: block;
-}
-
-/* =========================================================
-   RESPONSIVIDADE (TABLET E MOBILE)
-   ========================================================= */
-@media (max-width: 992px) {
-  .nav-divider,
-  .header-cap {
-    display: none;
-  }
-
-  .mobile-menu-btn {
-    display: flex;
-  }
-
-  .nav-links {
-    display: none;
-    position: absolute;
-    top: 84px;
-    left: 0;
-    right: 0;
-    background-color: var(--bg-cream);
-    border-bottom: 2px solid var(--green-dark);
-    flex-direction: column;
-    padding: 18px 24px 24px;
-    gap: 10px;
-    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
-  }
-
-  .nav-links.open {
-    display: flex;
-  }
-
-  .nav-link {
-    width: 100%;
-    text-align: center;
-  }
-
-  .hero-grid {
-    grid-template-columns: 1fr;
-    text-align: center;
-  }
-
-  .title-with-sparkles,
-  .hero-subtitle-wrapper {
-    justify-content: center;
-  }
-
-  .cards-grid {
-    grid-template-columns: 1fr;
-    max-width: 520px;
-    margin: 0 auto;
-  }
-
-  .benefits-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .atom-decor {
-    display: none;
-  }
-}
-
-@media (max-width: 600px) {
-  .discount-banner {
-    flex-direction: column;
-    text-align: center;
-    padding: 24px 20px;
-  }
-
-  .mini-cards-group {
-    grid-template-columns: 1fr;
-  }
-
-  .cta-pill-box {
-    border-radius: 28px;
-    padding: 26px 20px;
-  }
-
-  .footer-content {
-    flex-direction: column;
-    text-align: center;
-  }
-}
-
-/* =========================================================
-   PÁGINA: REFORÇO ENSINO MÉDIO E FUNDAMENTAL
+   9. PÁGINA: REFORÇO ENSINO MÉDIO E FUNDAMENTAL (E HERO INTERNO)
    ========================================================= */
 .em-hero-section {
   position: relative;
@@ -809,25 +761,17 @@ ul {
 }
 
 .em-blob-left {
-  position: absolute;
   left: -110px;
   top: 25px;
   width: 240px;
   height: 290px;
-  background-color: #DFDDD0;
-  border-radius: 50%;
-  pointer-events: none;
 }
 
 .em-blob-right {
-  position: absolute;
   right: -110px;
   top: 15px;
   width: 250px;
   height: 310px;
-  background-color: #DFDDD0;
-  border-radius: 50%;
-  pointer-events: none;
 }
 
 .em-chem-left {
@@ -904,12 +848,8 @@ ul {
 }
 
 .em-hero-title {
-  font-family: var(--font-serif);
-  font-weight: 800;
   font-size: clamp(2.5rem, 5.2vw, 4.1rem);
   line-height: 1.06;
-  color: var(--green-dark);
-  letter-spacing: -0.02em;
 }
 
 .em-cursive-row {
@@ -921,21 +861,18 @@ ul {
 }
 
 .em-hero-cursive {
-  font-family: var(--font-cursive);
   font-size: clamp(2.1rem, 4.2vw, 3.25rem);
-  font-weight: 600;
-  color: var(--green-dark);
   line-height: 1.12;
 }
 
 .em-hero-desc {
   margin-top: 14px;
   font-size: clamp(1.05rem, 1.45vw, 1.24rem);
-  color: var(--text-dark);
+  color: #1D261F;
 }
 
 .em-hero-desc strong {
-  color: var(--green-dark);
+  color: #1E3524;
   font-weight: 700;
 }
 
@@ -975,55 +912,12 @@ ul {
   font-family: var(--font-sans);
   font-size: 0.78rem;
   font-weight: 500;
-  color: var(--bg-pill-beige);
+  color: #EAE6D7;
   margin-top: 2px;
 }
 
-/* Detalhes específicos do CTA nesta página (raio e estrelinhas laterais) */
-.cta-bolt {
-  width: 24px;
-  height: 32px;
-  margin-left: 8px;
-}
-
-.cta-left-stars {
-  position: absolute;
-  left: -42px;
-  bottom: 14px;
-  width: 34px;
-  height: 34px;
-}
-
-@media (max-width: 992px) {
-  .em-cards-row-top {
-    grid-template-columns: 1fr;
-    max-width: 480px;
-    margin: 0 auto 22px;
-  }
-
-  .em-cards-row-bottom {
-    grid-template-columns: 1fr;
-    max-width: 480px;
-    margin: 0 auto;
-  }
-
-  .em-chem-left,
-  .em-chem-right,
-  .em-mini-dna,
-  .cta-left-stars {
-    display: none;
-  }
-}
-
-@media (max-width: 600px) {
-  .em-title-atom {
-    width: 40px;
-    height: 40px;
-  }
-}
-
 /* =========================================================
-   PÁGINA: NOSSAS MATÉRIAS (GRADE 4x3 DE DISCIPLINAS)
+   10. PÁGINA: NOSSAS MATÉRIAS (GRADE 4x3 DE DISCIPLINAS)
    ========================================================= */
 .mat-section {
   padding: 18px 0 46px;
@@ -1073,11 +967,11 @@ ul {
   gap: 8px;
   font-size: 0.85rem;
   line-height: 1.35;
-  color: var(--text-dark);
+  color: #1D261F;
 }
 
 .mat-dot {
-  color: var(--gold-accent);
+  color: #C49B45;
   font-size: 0.9rem;
   line-height: 1.25;
   flex-shrink: 0;
@@ -1093,25 +987,8 @@ ul {
   font-size: clamp(1.65rem, 2.8vw, 2.2rem);
 }
 
-@media (max-width: 1080px) {
-  .mat-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-@media (max-width: 600px) {
-  .mat-grid {
-    grid-template-columns: 1fr;
-    max-width: 420px;
-  }
-
-  .mat-cta-pill {
-    padding: 26px 22px;
-  }
-}
-
 /* =========================================================
-   PÁGINA: SOBRE MIM
+   11. PÁGINA: SOBRE MIM
    ========================================================= */
 .about-section {
   position: relative;
@@ -1120,25 +997,17 @@ ul {
 }
 
 .about-blob-left {
-  position: absolute;
   left: -130px;
   bottom: 20px;
   width: 240px;
   height: 360px;
-  background-color: #DFDDD0;
-  border-radius: 50%;
-  pointer-events: none;
 }
 
 .about-blob-right {
-  position: absolute;
   right: -90px;
   top: 20px;
   width: 340px;
   height: 460px;
-  background-color: #DFDDD0;
-  border-radius: 50%;
-  pointer-events: none;
 }
 
 .about-grid {
@@ -1153,17 +1022,13 @@ ul {
 .about-eyebrow {
   font-size: clamp(1.1rem, 1.5vw, 1.35rem);
   font-weight: 700;
-  color: var(--text-dark);
+  color: #1D261F;
   margin-bottom: 4px;
 }
 
 .about-title {
-  font-family: var(--font-serif);
-  font-weight: 800;
   font-size: clamp(2.8rem, 5.2vw, 4.35rem);
   line-height: 1.04;
-  color: var(--green-dark);
-  letter-spacing: -0.02em;
 }
 
 .about-cursive-row {
@@ -1175,11 +1040,7 @@ ul {
 }
 
 .about-cursive {
-  font-family: var(--font-cursive);
   font-size: clamp(2rem, 3.6vw, 2.9rem);
-  font-weight: 600;
-  color: var(--green-dark);
-  line-height: 1.1;
 }
 
 .about-paragraphs {
@@ -1188,7 +1049,7 @@ ul {
   gap: 18px;
   font-size: 1.02rem;
   line-height: 1.62;
-  color: var(--text-dark);
+  color: #1D261F;
   max-width: 540px;
 }
 
@@ -1307,41 +1168,8 @@ ul {
   z-index: 3;
 }
 
-@media (max-width: 960px) {
-  .about-grid {
-    grid-template-columns: 1fr;
-    text-align: center;
-  }
-
-  .about-cursive-row {
-    justify-content: center;
-  }
-
-  .about-paragraphs {
-    margin: 0 auto;
-    text-align: left;
-  }
-
-  .about-photo-col {
-    order: -1; /* Mostra a foto primeiro no celular para melhor hierarquia visual */
-  }
-}
-
-@media (max-width: 480px) {
-  .oval-frame-outer {
-    width: 260px;
-    height: 350px;
-  }
-
-  .about-atom-right,
-  .about-chem-bottom {
-    width: 68px;
-    height: 68px;
-  }
-}
-
 /* =========================================================
-   PÁGINA: CONTATO E COMO AGENDAR
+   12. PÁGINA: CONTATO E COMO AGENDAR
    ========================================================= */
 .contact-hero {
   padding: 54px 0 38px;
@@ -1361,12 +1189,7 @@ ul {
 }
 
 .contact-hero-title {
-  font-family: var(--font-serif);
-  font-weight: 800;
   font-size: clamp(2.6rem, 5vw, 4.1rem);
-  line-height: 1.05;
-  color: var(--green-dark);
-  letter-spacing: -0.02em;
 }
 
 .contact-dna-top {
@@ -1459,7 +1282,7 @@ ul {
 .step-label {
   font-size: 0.8rem;
   font-weight: 700;
-  color: var(--bg-cream);
+  color: #F6F4EC;
   opacity: 0.95;
   line-height: 1.1;
 }
@@ -1480,14 +1303,14 @@ ul {
 .step-card-body p {
   font-size: 0.92rem;
   line-height: 1.45;
-  color: var(--text-dark);
+  color: #1D261F;
 }
 
 /* Faixa Política de Cancelamento e Reagendamento */
 .policy-banner {
   margin-top: 28px;
-  background-color: var(--bg-pill-beige);
-  border: 1.3px solid var(--border-olive);
+  background-color: #EAE6D7;
+  border: 1.3px solid #B9B59E;
   border-radius: 20px;
   padding: 20px 32px;
   display: flex;
@@ -1515,51 +1338,22 @@ ul {
   font-family: var(--font-sans);
   font-size: 1.05rem;
   font-weight: 700;
-  color: var(--text-dark);
+  color: #1D261F;
   margin-bottom: 4px;
 }
 
 .policy-content p {
   font-size: 0.96rem;
   line-height: 1.45;
-  color: var(--text-dark);
+  color: #1D261F;
 }
 
 .contact-cta-pill {
   max-width: 620px;
 }
 
-@media (max-width: 1024px) {
-  .steps-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .contact-dna-top,
-  .contact-dna-bottom {
-    display: none;
-  }
-}
-
-@media (max-width: 600px) {
-  .steps-grid {
-    grid-template-columns: 1fr;
-    max-width: 420px;
-    margin: 0 auto;
-  }
-
-  .contact-title-atom {
-    display: none;
-  }
-
-  .policy-banner {
-    flex-direction: column;
-    text-align: center;
-    padding: 22px 20px;
-  }
-}
-
 /* =========================================================
-   PÁGINA: HORÁRIOS DE ATENDIMENTO (AGENDA EM TEMPO REAL)
+   13. PÁGINA: HORÁRIOS DE ATENDIMENTO (AGENDA EM TEMPO REAL)
    ========================================================= */
 .schedule-hero {
   padding: 46px 0 26px;
@@ -1570,20 +1364,12 @@ ul {
 }
 
 .schedule-title {
-  font-family: var(--font-serif);
-  font-weight: 800;
   font-size: clamp(2.35rem, 4.8vw, 3.85rem);
   line-height: 1.06;
-  color: var(--green-dark);
-  letter-spacing: -0.02em;
 }
 
 .schedule-cursive {
-  font-family: var(--font-cursive);
   font-size: clamp(2rem, 3.8vw, 3.1rem);
-  font-weight: 600;
-  color: var(--green-dark);
-  line-height: 1.1;
   margin-top: 2px;
 }
 
@@ -1591,7 +1377,7 @@ ul {
   margin-top: 10px;
   font-size: clamp(0.92rem, 1.3vw, 1.05rem);
   font-weight: 600;
-  color: var(--text-dark);
+  color: #1D261F;
 }
 
 .schedule-atom-left {
@@ -1652,7 +1438,7 @@ ul {
 .schedule-sync-status {
   text-align: right;
   font-size: 0.78rem;
-  color: var(--text-muted);
+  color: #4A544C;
   margin-bottom: 8px;
 }
 
@@ -1661,7 +1447,7 @@ ul {
   overflow-x: auto;
   border-radius: 16px;
   border: 1.5px solid #96947A;
-  background-color: var(--bg-card);
+  background-color: #FAF9F3;
   box-shadow: 0 8px 24px rgba(30, 53, 36, 0.06);
 }
 
@@ -1673,8 +1459,8 @@ ul {
 }
 
 .schedule-table thead th {
-  background-color: var(--green-dark);
-  color: var(--bg-cream);
+  background-color: #1E3524;
+  color: #F6F4EC;
   font-family: var(--font-sans);
   font-size: 0.98rem;
   font-weight: 700;
@@ -1720,7 +1506,7 @@ ul {
 
 .schedule-table tbody td.time-col {
   background-color: #F4F1E6;
-  color: var(--text-dark);
+  color: #1D261F;
   border-right: 1.5px solid #B5B096;
 }
 
@@ -1735,7 +1521,9 @@ ul {
   font-size: 0.82rem;
   font-weight: 600;
   letter-spacing: 0.01em;
-  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+  transition: transform var(--transition-fast),
+              box-shadow var(--transition-fast),
+              background-color var(--transition-fast);
 }
 
 /* Disponível: Verde oliva médio clicável */
@@ -1755,7 +1543,7 @@ ul {
 
 /* Reservado: Verde musgo escuro */
 .pill-reserved {
-  background-color: #3E4D3C;
+  background-color: #3A5A40;
   color: #FAF9F3;
   cursor: default;
 }
@@ -1777,7 +1565,7 @@ ul {
   gap: 28px;
   font-size: 0.92rem;
   font-weight: 600;
-  color: var(--text-dark);
+  color: #1D261F;
 }
 
 .legend-item {
@@ -1790,7 +1578,7 @@ ul {
   font-style: normal;
   font-weight: 400;
   font-size: 0.82rem;
-  color: var(--text-muted);
+  color: #4A544C;
 }
 
 .legend-swatch {
@@ -1814,9 +1602,183 @@ ul {
   font-size: 1.1rem;
 }
 
+/* =========================================================
+   14. RESPONSIVIDADE (BREAKPOINTS CONSOLIDADOS)
+   ========================================================= */
+@media (max-width: 1080px) {
+  .mat-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 1024px) {
+  .steps-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .contact-dna-top,
+  .contact-dna-bottom {
+    display: none;
+  }
+}
+
+@media (max-width: 992px) {
+  /* Navegação Mobile */
+  .nav-divider,
+  .header-cap {
+    display: none;
+  }
+
+  .mobile-menu-btn {
+    display: flex;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 84px;
+    left: 0;
+    right: 0;
+    background-color: #F6F4EC;
+    border-bottom: 2px solid #1E3524;
+    flex-direction: column;
+    padding: 18px 24px 24px;
+    gap: 10px;
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-link {
+    width: 100%;
+    text-align: center;
+  }
+
+  /* Home */
+  .hero-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .title-with-sparkles,
+  .hero-subtitle-wrapper {
+    justify-content: center;
+  }
+
+  .cards-grid {
+    grid-template-columns: 1fr;
+    max-width: 520px;
+    margin: 0 auto;
+  }
+
+  .benefits-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Ensino Médio */
+  .em-cards-row-top {
+    grid-template-columns: 1fr;
+    max-width: 480px;
+    margin: 0 auto 22px;
+  }
+
+  .em-cards-row-bottom {
+    grid-template-columns: 1fr;
+    max-width: 480px;
+    margin: 0 auto;
+  }
+
+  /* Oculta decorações laterais em telas médias */
+  .atom-decor,
+  .em-chem-left,
+  .em-chem-right,
+  .em-mini-dna,
+  .cta-left-stars {
+    display: none;
+  }
+}
+
+@media (max-width: 960px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .about-cursive-row {
+    justify-content: center;
+  }
+
+  .about-paragraphs {
+    margin: 0 auto;
+    text-align: left;
+  }
+
+  .about-photo-col {
+    order: -1; /* Mostra a foto primeiro no celular para melhor hierarquia visual */
+  }
+}
+
 @media (max-width: 900px) {
   .schedule-atom-left,
   .schedule-dna-right {
     display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .discount-banner,
+  .policy-banner {
+    flex-direction: column;
+    text-align: center;
+    padding: 22px 20px;
+  }
+
+  .mini-cards-group {
+    grid-template-columns: 1fr;
+  }
+
+  .cta-pill-box {
+    border-radius: 28px;
+    padding: 26px 20px;
+  }
+
+  .mat-cta-pill {
+    padding: 26px 22px;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .em-title-atom {
+    width: 40px;
+    height: 40px;
+  }
+
+  .mat-grid,
+  .steps-grid {
+    grid-template-columns: 1fr;
+    max-width: 420px;
+    margin: 0 auto;
+  }
+
+  .contact-title-atom {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .oval-frame-outer {
+    width: 260px;
+    height: 350px;
+  }
+
+  .about-atom-right,
+  .about-chem-bottom {
+    width: 68px;
+    height: 68px;
   }
 }
