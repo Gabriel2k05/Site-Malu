@@ -1,32 +1,55 @@
 document.addEventListener('DOMContentLoaded', () => {
   /* =========================================================
-     1. ANIMAÇÃO ONHOVER NOS CARDS (VALORES, PACOTES, HORÁRIOS)
+     1. CONFIGURAÇÕES GLOBAIS (EDITE AQUI QUANDO PRECISAR)
      ========================================================= */
-  const interactiveCards = document.querySelectorAll('.interactive-card');
+
+  // >>> ONDE COLOCAR O LINK DA PLANILHA DO GOOGLE SHEETS <<<
+  // 1. No Google Sheets: Arquivo > Compartilhar > Publicar na web
+  // 2. Escolha apenas a aba "Agenda Site" e o formato "Valores separados por vírgula (.csv)"
+  // 3. Cole a URL gerada entre as aspas abaixo:
+  const AGENDA_CSV_URL = '';
+
+  const CARD_HOVER_CONFIG = {
+    selector: '.interactive-card',
+    liftY: '-8px',
+    scale: '1.015',
+    activeClass: 'is-hovered'
+  };
+
+  const WHATSAPP_CONFIG = {
+    phone: '5571981053996', 
+    defaultMessage:
+      'Olá, Malu! Vim pelo site do Reforço de Biomedicina e gostaria de agendar uma aula.'
+  };
+
+  /* =========================================================
+     2. ANIMAÇÃO ONHOVER NOS CARDS DO SITE
+     ========================================================= */
+  const interactiveCards = document.querySelectorAll(CARD_HOVER_CONFIG.selector);
+
+  function applyCardHover(card) {
+    card.classList.add(CARD_HOVER_CONFIG.activeClass);
+    card.style.transform = `translateY(${CARD_HOVER_CONFIG.liftY}) scale(${CARD_HOVER_CONFIG.scale})`;
+  }
+
+  function resetCardHover(card) {
+    card.classList.remove(CARD_HOVER_CONFIG.activeClass);
+    card.style.transform = 'translateY(0) scale(1)';
+  }
 
   interactiveCards.forEach((card) => {
-    card.addEventListener('mouseenter', () => {
-      card.classList.add('is-hovered');
-      card.style.transform = 'translateY(-8px) scale(1.015)';
-    });
-
-    card.addEventListener('mouseleave', () => {
-      card.classList.remove('is-hovered');
-      card.style.transform = 'translateY(0) scale(1)';
-    });
+    card.addEventListener('mouseenter', () => applyCardHover(card));
+    card.addEventListener('mouseleave', () => resetCardHover(card));
 
     // Suporte tátil para dispositivos mobile
-    card.addEventListener('touchstart', () => {
-      card.classList.add('is-hovered');
-    }, { passive: true });
-
+    card.addEventListener('touchstart', () => applyCardHover(card), { passive: true });
     card.addEventListener('touchend', () => {
-      setTimeout(() => card.classList.remove('is-hovered'), 250);
+      setTimeout(() => resetCardHover(card), 250);
     }, { passive: true });
   });
 
   /* =========================================================
-     2. MENU RESPONSIVO (MOBILE)
+     3. MENU RESPONSIVO (MOBILE)
      ========================================================= */
   const mobileMenuBtn = document.getElementById('mobileMenuBtn');
   const navLinks = document.getElementById('navLinks');
@@ -39,16 +62,9 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   /* =========================================================
-     3. INTEGRAÇÃO PREPARADA PARA API DO WHATSAPP BUSINESS
+     4. INTEGRAÇÃO API WHATSAPP BUSINESS (GERAL E CONTEXTUAL)
      ========================================================= */
   const whatsappBtn = document.getElementById('whatsappBtn');
-
-  // Basta substituir pelo número oficial da professora (DDI + DDD + Número, apenas dígitos)
-  const WHATSAPP_CONFIG = {
-    phone: '5571981053996',
-    defaultMessage:
-      'Olá, Malu! Vim pelo site do Reforço de Biomedicina e gostaria de agendar uma aula.'
-  };
 
   function openWhatsAppChat(customMessage) {
     const text = encodeURIComponent(customMessage || WHATSAPP_CONFIG.defaultMessage);
@@ -58,7 +74,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
   if (whatsappBtn) {
     whatsappBtn.addEventListener('click', () => {
-      openWhatsAppChat();
+      const pageMessage = whatsappBtn.dataset.message;
+      openWhatsAppChat(pageMessage);
     });
   }
 
@@ -75,4 +92,142 @@ document.addEventListener('DOMContentLoaded', () => {
       link.classList.add('active');
     }
   });
+
+  /* =========================================================
+     6. AGENDA EM TEMPO REAL (LEITURA DO GOOGLE SHEETS CSV)
+        Só executa na página horarios.html (não afeta as outras)
+     ========================================================= */
+  const scheduleHead = document.getElementById('scheduleHead');
+  const scheduleBody = document.getElementById('scheduleBody');
+  const scheduleSyncStatus = document.getElementById('scheduleSyncStatus');
+
+  const FALLBACK_AGENDA_DATA = [
+    ['Horário', 'Seg 14/12', 'Ter 15/12', 'Qua 16/12', 'Qui 17/12', 'Sex 18/12', 'Sáb 19/12'],
+    ['08:00', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Disponível'],
+    ['09:00', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Reservado'],
+    ['10:00', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Disponível'],
+    ['11:00', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Reservado'],
+    ['12:00', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Disponível'],
+    ['13:00', 'Disponível', 'Reservado', 'Disponível', 'Disponível', 'Reservado', 'Disponível'],
+    ['14:00', 'Disponível', 'Disponível', 'Reservado', 'Disponível', 'Disponível', 'Indisponível'],
+    ['15:00', 'Reservado', 'Disponível', 'Disponível', 'Reservado', 'Disponível', 'Indisponível'],
+    ['16:00', 'Disponível', 'Reservado', 'Disponível', 'Disponível', 'Reservado', 'Indisponível'],
+    ['17:00', 'Reservado', 'Disponível', 'Reservado', 'Reservado', 'Reservado', 'Indisponível'],
+    ['18:00', 'Disponível', 'Reservado', 'Disponível', 'Disponível', 'Disponível', 'Indisponível']
+  ];
+
+  function parseCsvToMatrix(csvText) {
+    return csvText
+      .trim()
+      .split(/\r?\n/)
+      .map((line) =>
+        line.split(',').map((cell) => cell.replace(/^"|"$/g, '').trim())
+      );
+  }
+
+  function renderScheduleTable(matrix) {
+    if (!scheduleHead || !scheduleBody || !matrix || matrix.length < 2) return;
+
+    const headers = matrix[0];
+    const rows = matrix.slice(1);
+
+    const headerRow = document.createElement('tr');
+    headers.forEach((headerText) => {
+      const th = document.createElement('th');
+      th.textContent = headerText;
+      headerRow.appendChild(th);
+    });
+    scheduleHead.innerHTML = '';
+    scheduleHead.appendChild(headerRow);
+
+    scheduleBody.innerHTML = '';
+
+    rows.forEach((row) => {
+      if (!row[0]) return;
+
+      const tr = document.createElement('tr');
+      const timeLabel = row[0];
+
+      const timeTd = document.createElement('td');
+      timeTd.className = 'time-col';
+      timeTd.textContent = timeLabel;
+      tr.appendChild(timeTd);
+
+      for (let colIndex = 1; colIndex < headers.length; colIndex++) {
+        const td = document.createElement('td');
+        const rawStatus = (row[colIndex] || 'Indisponível').trim();
+        const normalized = rawStatus
+          .toLowerCase()
+          .normalize('NFD')
+          .replace(/[\u0300-\u036f]/g, '');
+
+        if (normalized === 'disponivel') {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'status-pill pill-available';
+          btn.textContent = 'Disponível';
+          btn.title = `Agendar ${headers[colIndex]} às ${timeLabel}`;
+
+          btn.addEventListener('click', () => {
+            const dayHeader = headers[colIndex];
+            const msg = `Olá, Malu! Vi na agenda do site que o horário de ${dayHeader} às ${timeLabel} está disponível e gostaria de agendar.`;
+            openWhatsAppChat(msg);
+          });
+
+          td.appendChild(btn);
+        } else if (normalized === 'reservado') {
+          const span = document.createElement('span');
+          span.className = 'status-pill pill-reserved';
+          span.textContent = 'Reservado';
+          td.appendChild(span);
+        } else {
+          const span = document.createElement('span');
+          span.className = 'status-unavailable';
+          span.textContent = 'Indisponível';
+          td.appendChild(span);
+        }
+
+        tr.appendChild(td);
+      }
+
+      scheduleBody.appendChild(tr);
+    });
+  }
+
+  async function initSchedule() {
+    if (!scheduleHead || !scheduleBody) return;
+
+    if (!AGENDA_CSV_URL) {
+      renderScheduleTable(FALLBACK_AGENDA_DATA);
+      if (scheduleSyncStatus) {
+        scheduleSyncStatus.textContent = 'Visualização de demonstração (aguardando vínculo com a planilha).';
+      }
+      return;
+    }
+
+    try {
+      const separator = AGENDA_CSV_URL.includes('?') ? '&' : '?';
+      const freshUrl = `${AGENDA_CSV_URL}${separator}t=${Date.now()}`;
+
+      const response = await fetch(freshUrl);
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+
+      const csvText = await response.text();
+      const matrix = parseCsvToMatrix(csvText);
+
+      renderScheduleTable(matrix);
+
+      if (scheduleSyncStatus) {
+        scheduleSyncStatus.textContent = 'Agenda sincronizada com a planilha oficial.';
+      }
+    } catch (error) {
+      console.error('Erro ao buscar agenda do Google Sheets:', error);
+      renderScheduleTable(FALLBACK_AGENDA_DATA);
+      if (scheduleSyncStatus) {
+        scheduleSyncStatus.textContent = 'Exibindo horários padrão (não foi possível conectar à planilha agora).';
+      }
+    }
+  }
+
+  initSchedule();
 });

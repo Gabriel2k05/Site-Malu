@@ -1339,3 +1339,484 @@ ul {
     height: 68px;
   }
 }
+
+/* =========================================================
+   PÁGINA: CONTATO E COMO AGENDAR
+   ========================================================= */
+.contact-hero {
+  padding: 54px 0 38px;
+}
+
+.contact-title-wrap {
+  position: relative;
+  display: inline-block;
+}
+
+.contact-title-atom {
+  position: absolute;
+  left: -62px;
+  top: -12px;
+  width: 54px;
+  height: 54px;
+}
+
+.contact-hero-title {
+  font-family: var(--font-serif);
+  font-weight: 800;
+  font-size: clamp(2.6rem, 5vw, 4.1rem);
+  line-height: 1.05;
+  color: var(--green-dark);
+  letter-spacing: -0.02em;
+}
+
+.contact-dna-top {
+  position: absolute;
+  right: 17%;
+  top: 26px;
+  width: 54px;
+  height: 82px;
+  pointer-events: none;
+}
+
+.contact-dna-bottom {
+  position: absolute;
+  left: 16%;
+  bottom: 14px;
+  width: 54px;
+  height: 82px;
+  pointer-events: none;
+}
+
+.contact-star-top-right {
+  position: absolute;
+  right: 21%;
+  top: -18px;
+  width: 16px;
+  height: 16px;
+}
+
+.contact-star-cursive {
+  width: 24px;
+  height: 24px;
+}
+
+.contact-star-mid-left {
+  position: absolute;
+  left: 4%;
+  top: 72px;
+  width: 18px;
+  height: 18px;
+}
+
+.contact-star-sub-left {
+  position: absolute;
+  left: 12%;
+  top: 118px;
+  width: 14px;
+  height: 14px;
+}
+
+.contact-star-mid-right {
+  position: absolute;
+  right: 12%;
+  top: 105px;
+  width: 16px;
+  height: 16px;
+}
+
+/* Grade de 4 Passos */
+.steps-section {
+  padding: 16px 0 42px;
+}
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.step-card {
+  border-radius: 16px;
+}
+
+.step-card-header {
+  padding: 14px 16px;
+  gap: 12px;
+  min-height: 70px;
+}
+
+.step-icon {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+}
+
+.step-header-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.step-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--bg-cream);
+  opacity: 0.95;
+  line-height: 1.1;
+}
+
+.step-header-text h2 {
+  font-family: var(--font-sans);
+  font-size: 0.96rem !important;
+  font-weight: 700;
+  line-height: 1.22;
+  margin-top: 2px;
+}
+
+.step-card-body {
+  padding: 18px 18px 20px;
+  justify-content: flex-start;
+}
+
+.step-card-body p {
+  font-size: 0.92rem;
+  line-height: 1.45;
+  color: var(--text-dark);
+}
+
+/* Faixa Política de Cancelamento e Reagendamento */
+.policy-banner {
+  margin-top: 28px;
+  background-color: var(--bg-pill-beige);
+  border: 1.3px solid var(--border-olive);
+  border-radius: 20px;
+  padding: 20px 32px;
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.policy-info-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 2.5px solid #B5B096;
+  color: #B5B096;
+  font-family: var(--font-serif);
+  font-size: 1.75rem;
+  font-weight: 700;
+  font-style: italic;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.policy-content h3 {
+  font-family: var(--font-sans);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 4px;
+}
+
+.policy-content p {
+  font-size: 0.96rem;
+  line-height: 1.45;
+  color: var(--text-dark);
+}
+
+.contact-cta-pill {
+  max-width: 620px;
+}
+
+@media (max-width: 1024px) {
+  .steps-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .contact-dna-top,
+  .contact-dna-bottom {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .steps-grid {
+    grid-template-columns: 1fr;
+    max-width: 420px;
+    margin: 0 auto;
+  }
+
+  .contact-title-atom {
+    display: none;
+  }
+
+  .policy-banner {
+    flex-direction: column;
+    text-align: center;
+    padding: 22px 20px;
+  }
+}
+
+/* =========================================================
+   PÁGINA: HORÁRIOS DE ATENDIMENTO (AGENDA EM TEMPO REAL)
+   ========================================================= */
+.schedule-hero {
+  padding: 46px 0 26px;
+}
+
+.schedule-hero-content {
+  max-width: 860px;
+}
+
+.schedule-title {
+  font-family: var(--font-serif);
+  font-weight: 800;
+  font-size: clamp(2.35rem, 4.8vw, 3.85rem);
+  line-height: 1.06;
+  color: var(--green-dark);
+  letter-spacing: -0.02em;
+}
+
+.schedule-cursive {
+  font-family: var(--font-cursive);
+  font-size: clamp(2rem, 3.8vw, 3.1rem);
+  font-weight: 600;
+  color: var(--green-dark);
+  line-height: 1.1;
+  margin-top: 2px;
+}
+
+.schedule-rule {
+  margin-top: 10px;
+  font-size: clamp(0.92rem, 1.3vw, 1.05rem);
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.schedule-atom-left {
+  position: absolute;
+  left: 9%;
+  bottom: 10px;
+  width: 72px;
+  height: 72px;
+  pointer-events: none;
+}
+
+.schedule-dna-right {
+  position: absolute;
+  right: 7%;
+  top: 24px;
+  width: 60px;
+  height: 92px;
+  pointer-events: none;
+}
+
+.schedule-star-left-main {
+  position: absolute;
+  left: 3%;
+  top: 14px;
+  width: 24px;
+  height: 24px;
+}
+
+.schedule-star-left-sub {
+  position: absolute;
+  left: 1%;
+  top: 0;
+  width: 14px;
+  height: 14px;
+}
+
+.schedule-star-right-main {
+  position: absolute;
+  right: 2%;
+  top: -12px;
+  width: 28px;
+  height: 28px;
+}
+
+.schedule-star-right-sub {
+  position: absolute;
+  right: 0;
+  top: 14px;
+  width: 15px;
+  height: 15px;
+}
+
+/* Tabela de Horários */
+.schedule-table-section {
+  padding: 8px 0 38px;
+}
+
+.schedule-sync-status {
+  text-align: right;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+
+.schedule-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 16px;
+  border: 1.5px solid #96947A;
+  background-color: var(--bg-card);
+  box-shadow: 0 8px 24px rgba(30, 53, 36, 0.06);
+}
+
+.schedule-table {
+  width: 100%;
+  min-width: 760px;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+.schedule-table thead th {
+  background-color: var(--green-dark);
+  color: var(--bg-cream);
+  font-family: var(--font-sans);
+  font-size: 0.98rem;
+  font-weight: 700;
+  padding: 13px 12px;
+  border-right: 1px solid rgba(233, 229, 216, 0.28);
+  white-space: nowrap;
+}
+
+.schedule-table thead th:last-child {
+  border-right: none;
+}
+
+.schedule-table tbody td {
+  padding: 9px 10px;
+  border-top: 1px solid #C6C2AD;
+  border-right: 1px solid #C6C2AD;
+  font-size: 0.92rem;
+  vertical-align: middle;
+}
+
+.schedule-table tbody td:last-child {
+  border-right: none;
+}
+
+/* Colunas alternadas em bege suave conforme o mockup */
+.schedule-table tbody td:nth-child(even) {
+  background-color: rgba(234, 230, 215, 0.55);
+}
+
+.schedule-table tbody td:nth-child(odd) {
+  background-color: rgba(250, 249, 243, 0.85);
+}
+
+/* Coluna de Horários fixa à esquerda (excelente no mobile) */
+.schedule-table thead th:first-child,
+.schedule-table tbody td.time-col {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  font-weight: 700;
+  min-width: 96px;
+}
+
+.schedule-table tbody td.time-col {
+  background-color: #F4F1E6;
+  color: var(--text-dark);
+  border-right: 1.5px solid #B5B096;
+}
+
+/* Pílulas de Status */
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 102px;
+  padding: 5px 14px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+/* Disponível: Verde oliva médio clicável */
+.pill-available {
+  background-color: #7D8E78;
+  color: #FAF9F3;
+  border: none;
+  cursor: pointer;
+  font-family: var(--font-sans);
+}
+
+.pill-available:hover {
+  background-color: #667861;
+  transform: translateY(-2px) scale(1.04);
+  box-shadow: 0 5px 12px rgba(30, 53, 36, 0.22);
+}
+
+/* Reservado: Verde musgo escuro */
+.pill-reserved {
+  background-color: #3E4D3C;
+  color: #FAF9F3;
+  cursor: default;
+}
+
+/* Indisponível: Texto sutil sem fundo */
+.status-unavailable {
+  color: #6E756B;
+  font-size: 0.84rem;
+  font-weight: 500;
+}
+
+/* Legenda abaixo da tabela */
+.schedule-legend {
+  margin-top: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.legend-item em {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.legend-swatch {
+  width: 24px;
+  height: 15px;
+  border-radius: 5px;
+  display: inline-block;
+}
+
+.swatch-available {
+  background-color: #7D8E78;
+}
+
+.swatch-reserved {
+  background-color: #3E4D3C;
+}
+
+.legend-dash {
+  color: #7D8E78;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+@media (max-width: 900px) {
+  .schedule-atom-left,
+  .schedule-dna-right {
+    display: none;
+  }
+}

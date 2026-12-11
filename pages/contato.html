@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contato e Como Agendar | Reforço de Biomedicina da Malu</title>
+
+  <!-- Google Fonts exatas da identidade visual -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="../assets/style.css" />
+</head>
+<body>
+  <!-- ================= HEADER / NAVBAR PADRONIZADO (PÁGINAS INTERNAS) ================= -->
+  <header class="navbar">
+    <div class="container navbar-content">
+      <a href="../index.html" class="brand">
+        <svg class="brand-dna" viewBox="0 0 48 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M12 6C12 20 36 22 36 32C36 42 12 44 12 58" stroke="#1E3524" stroke-width="3.2" stroke-linecap="round"/>
+          <path d="M36 6C36 20 12 22 12 32C12 42 36 44 36 58" stroke="#1E3524" stroke-width="3.2" stroke-linecap="round"/>
+          <line x1="15" y1="12" x2="33" y2="12" stroke="#1E3524" stroke-width="2.4" stroke-linecap="round"/>
+          <line x1="19" y1="19" x2="29" y2="19" stroke="#1E3524" stroke-width="2.4" stroke-linecap="round"/>
+          <line x1="19" y1="45" x2="29" y2="45" stroke="#1E3524" stroke-width="2.4" stroke-linecap="round"/>
+          <line x1="15" y1="52" x2="33" y2="52" stroke="#1E3524" stroke-width="2.4" stroke-linecap="round"/>
+        </svg>
+        <div class="brand-text">
+          <span>Reforço de</span>
+          <span>Biomedicina</span>
+          <span class="brand-line-star">
+            da Malu
+            <svg class="inline-sparkle" viewBox="0 0 24 24" fill="#C49B45" aria-hidden="true">
+              <path d="M12 1L14.5 9.5L23 12L14.5 14.5L12 23L9.5 14.5L1 12L9.5 9.5L12 1Z"/>
+            </svg>
+          </span>
+        </div>
+      </a>
+
+      <div class="nav-divider" aria-hidden="true"></div>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="../index.html" class="nav-link">Início</a>
+        <a href="horarios.html" class="nav-link">Horários</a>
+        <a href="reforco_ensino_medio.html" class="nav-link nav-multiline">
+          Reforço para<br />Ensino Médio e Fundamental
+        </a>
+        <a href="sobre-mim.html" class="nav-link">Sobre mim</a>
+        <a href="materias.html" class="nav-link">Matérias</a>
+        <a href="contato.html" class="nav-link active">Contato</a>
+      </nav>
+
+      <div class="header-cap" aria-hidden="true">
+        <svg viewBox="0 0 64 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M32 6L4 20L32 34L60 20L32 6Z" fill="#1E3524"/>
+          <path d="M14 26V36C14 39.5 22 43 32 43C42 43 50 39.5 50 36V26L32 35L14 26Z" fill="#1E3524"/>
+          <path d="M55 22V35" stroke="#1E3524" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="55" cy="37" r="2.5" fill="#1E3524"/>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO CENTRALIZADO ================= -->
+    <section class="em-hero-section contact-hero">
+      <div class="em-blob-left" aria-hidden="true"></div>
+      <div class="em-blob-right" aria-hidden="true"></div>
+
+      <!-- DNA Superior Direito -->
+      <svg class="contact-dna-top" viewBox="0 0 56 88" fill="none" aria-hidden="true">
+        <g transform="rotate(-38 28 44)">
+          <path d="M14 6C14 25 42 28 42 44C42 60 14 63 14 82" stroke="#7A8A74" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M42 6C42 25 14 28 14 44C14 60 42 63 42 82" stroke="#7A8A74" stroke-width="2.2" stroke-linecap="round"/>
+          <line x1="18" y1="16" x2="38" y2="16" stroke="#7A8A74" stroke-width="1.6"/>
+          <line x1="20" y1="28" x2="36" y2="28" stroke="#7A8A74" stroke-width="1.6"/>
+          <line x1="20" y1="60" x2="36" y2="60" stroke="#7A8A74" stroke-width="1.6"/>
+          <line x1="18" y1="72" x2="38" y2="72" stroke="#7A8A74" stroke-width="1.6"/>
+        </g>
+      </svg>
+
+      <!-- DNA Inferior Esquerdo -->
+      <svg class="contact-dna-bottom" viewBox="0 0 56 88" fill="none" aria-hidden="true">
+        <g transform="rotate(-38 28 44)">
+          <path d="M14 6C14 25 42 28 42 44C42 60 14 63 14 82" stroke="#7A8A74" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M42 6C42 25 14 28 14 44C14 60 42 63 42 82" stroke="#7A8A74" stroke-width="2.2" stroke-linecap="round"/>
+          <line x1="18" y1="16" x2="38" y2="16" stroke="#7A8A74" stroke-width="1.6"/>
+          <line x1="20" y1="28" x2="36" y2="28" stroke="#7A8A74" stroke-width="1.6"/>
+          <line x1="20" y1="60" x2="36" y2="60" stroke="#7A8A74" stroke-width="1.6"/>
+          <line x1="18" y1="72" x2="38" y2="72" stroke="#7A8A74" stroke-width="1.6"/>
+        </g>
+      </svg>
+
+      <div class="container em-hero-content">
+        <svg class="contact-star-top-right" viewBox="0 0 24 24" fill="#C49B45" aria-hidden="true">
+          <path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5L12 0Z"/>
+        </svg>
+
+        <div class="contact-title-wrap">
+          <svg class="contact-title-atom" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <ellipse cx="32" cy="32" rx="26" ry="10" transform="rotate(-30 32 32)" stroke="#7A8A74" stroke-width="1.8"/>
+            <ellipse cx="32" cy="32" rx="26" ry="10" transform="rotate(30 32 32)" stroke="#7A8A74" stroke-width="1.8"/>
+            <ellipse cx="32" cy="32" rx="26" ry="10" transform="rotate(90 32 32)" stroke="#7A8A74" stroke-width="1.8"/>
+            <circle cx="32" cy="32" r="3.5" fill="#7A8A74"/>
+          </svg>
+
+          <h1 class="contact-hero-title">
+            Como Agendar<br />
+            sua Aula
+          </h1>
+        </div>
+
+        <div class="em-cursive-row">
+          <p class="em-hero-cursive">Passo a passo simples e rápido</p>
+          <svg class="contact-star-cursive" viewBox="0 0 24 24" fill="#C49B45" aria-hidden="true">
+            <path d="M12 0L14.8 9.2L24 12L14.8 14.8L12 24L9.2 14.8L0 12L9.2 9.2L12 0Z"/>
+          </svg>
+        </div>
+
+        <svg class="contact-star-mid-left" viewBox="0 0 24 24" fill="#C49B45" aria-hidden="true">
+          <path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5L12 0Z"/>
+        </svg>
+        <svg class="contact-star-sub-left" viewBox="0 0 24 24" fill="#C49B45" aria-hidden="true">
+          <path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5L12 0Z"/>
+        </svg>
+        <svg class="contact-star-mid-right" viewBox="0 0 24 24" fill="#6F7A68" aria-hidden="true">
+          <path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5L12 0Z"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ================= 4 PASSOS DO AGENDAMENTO ================= -->
+    <section class="steps-section">
+      <div class="container">
+        <div class="steps-grid">
+          <!-- PASSO 1 -->
+          <article class="info-card interactive-card step-card">
+            <div class="card-header step-card-header">
+              <!-- Ícone Calendário + Relógio dourado -->
+              <svg class="step-icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                <rect x="5" y="8" width="24" height="22" rx="3" stroke="#C49B45" stroke-width="2.2"/>
+                <line x1="5" y1="14" x2="29" y2="14" stroke="#C49B45" stroke-width="2.2"/>
+                <line x1="11" y1="5" x2="11" y2="10" stroke="#C49B45" stroke-width="2.2" stroke-linecap="round"/>
+                <line x1="23" y1="5" x2="23" y2="10" stroke="#C49B45" stroke-width="2.2" stroke-linecap="round"/>
+                <rect x="9" y="18" width="3" height="3" fill="#C49B45"/>
+                <rect x="15" y="18" width="3" height="3" fill="#C49B45"/>
+                <rect x="9" y="23" width="3" height="3" fill="#C49B45"/>
+                <circle cx="28" cy="27" r="7" fill="#1E3524" stroke="#C49B45" stroke-width="2"/>
+                <path d="M28 23.5V27L30.5 28.5" stroke="#C49B45" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+              <div class="step-header-text">
+                <span class="step-label">Passo 1 •</span>
+                <h2>Consulte a Agenda</h2>
+              </div>
+            </div>
+            <div class="card-body step-card-body">
+              <p>Olhe os horários disponíveis na aba "Horários".</p>
+            </div>
+          </article>
+
+          <!-- PASSO 2 -->
+          <article class="info-card interactive-card step-card">
+            <div class="card-header step-card-header">
+              <!-- Ícone Celular + Balão de Mensagem dourado -->
+              <svg class="step-icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                <rect x="8" y="5" width="16" height="30" rx="3" stroke="#C49B45" stroke-width="2.2"/>
+                <line x1="14" y1="31" x2="18" y2="31" stroke="#C49B45" stroke-width="2" stroke-linecap="round"/>
+                <rect x="18" y="12" width="16" height="11" rx="2.5" fill="#1E3524" stroke="#C49B45" stroke-width="2"/>
+                <line x1="21" y1="16" x2="31" y2="16" stroke="#C49B45" stroke-width="1.8" stroke-linecap="round"/>
+                <line x1="21" y1="19.5" x2="28" y2="19.5" stroke="#C49B45" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+              <div class="step-header-text">
+                <span class="step-label">Passo 2 •</span>
+                <h2>Envie o Formulário</h2>
+              </div>
+            </div>
+            <div class="card-body step-card-body">
+              <p>Acesse o WhatsApp Business e preencha o formulário.</p>
+            </div>
+          </article>
+
+          <!-- PASSO 3 -->
+          <article class="info-card interactive-card step-card">
+            <div class="card-header step-card-header">
+              <!-- Ícone Documento + Check dourado -->
+              <svg class="step-icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                <rect x="7" y="6" width="20" height="27" rx="3" stroke="#C49B45" stroke-width="2.2"/>
+                <line x1="11" y1="13" x2="23" y2="13" stroke="#C49B45" stroke-width="2" stroke-linecap="round"/>
+                <line x1="11" y1="18" x2="23" y2="18" stroke="#C49B45" stroke-width="2" stroke-linecap="round"/>
+                <line x1="11" y1="23" x2="17" y2="23" stroke="#C49B45" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="27" cy="27" r="7" fill="#1E3524" stroke="#C49B45" stroke-width="2"/>
+                <path d="M24 27L26.2 29.2L30.5 24.8" stroke="#C49B45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <div class="step-header-text">
+                <span class="step-label">Passo 3 •</span>
+                <h2>Confirmação</h2>
+              </div>
+            </div>
+            <div class="card-body step-card-body">
+              <p>Aguarde a confirmação do horário e tire suas dúvidas.</p>
+            </div>
+          </article>
+
+          <!-- PASSO 4 -->
+          <article class="info-card interactive-card step-card">
+            <div class="card-header step-card-header">
+              <!-- Ícone Cartão de Pagamento dourado -->
+              <svg class="step-icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                <rect x="5" y="10" width="30" height="20" rx="3.5" stroke="#C49B45" stroke-width="2.2"/>
+                <line x1="5" y1="16" x2="35" y2="16" stroke="#C49B45" stroke-width="3"/>
+                <rect x="10" y="21" width="6" height="4" rx="1" fill="#C49B45"/>
+                <line x1="20" y1="23" x2="29" y2="23" stroke="#C49B45" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+              <div class="step-header-text">
+                <span class="step-label">Passo 4 •</span>
+                <h2>Pagamento</h2>
+              </div>
+            </div>
+            <div class="card-body step-card-body">
+              <p>O agendamento só é concluído após o pagamento.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- FAIXA: POLÍTICA DE CANCELAMENTO E REAGENDAMENTO -->
+        <div class="policy-banner">
+          <div class="policy-info-icon" aria-hidden="true">i</div>
+          <div class="policy-content">
+            <h3>Política de Cancelamento e Reagendamento:</h3>
+            <p>Em caso de cancelamento, devolvemos metade do valor pago (50%).</p>
+            <p>Em caso de imprevisto, é possível 1 reagendamento sem custos adicionais.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SEÇÃO CTA WHATSAPP ================= -->
+    <section class="cta-section">
+      <div class="container cta-wrapper">
+        <div class="cta-pill-box contact-cta-pill">
+          <svg class="cta-left-stars" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <path d="M14 4L16 11L23 13L16 15L14 22L12 15L5 13L12 11L14 4Z" fill="#C49B45"/>
+            <path d="M27 20L28.5 25L33.5 26.5L28.5 28L27 33L25.5 28L20.5 26.5L25.5 25L27 20Z" fill="#C49B45"/>
+          </svg>
+
+          <div class="cta-heading-wrap">
+            <h2>Pronto para agendar?</h2>
+            <svg class="cta-burst" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <line x1="4" y1="16" x2="10" y2="3" stroke="#1E3524" stroke-width="2.8" stroke-linecap="round"/>
+              <line x1="9" y1="21" x2="22" y2="10" stroke="#1E3524" stroke-width="2.8" stroke-linecap="round"/>
+              <line x1="12" y1="26" x2="27" y2="23" stroke="#1E3524" stroke-width="2.8" stroke-linecap="round"/>
+            </svg>
+          </div>
+
+          <p class="cta-sub">Entre em contato:</p>
+
+          <button type="button" id="whatsappBtn" class="whatsapp-btn">
+            <svg class="wa-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <path
+                d="M16 3C8.82 3 3 8.82 3 16C3 18.3 3.6 20.46 4.65 22.34L3 29L9.86 27.39C11.67 28.35 13.77 28.9 16 28.9C23.18 28.9 29 23.08 29 15.9C29 8.72 23.18 3 16 3Z"
+                stroke="#E9E5D8"
+                stroke-width="2.2"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M12.2 10.8C11.9 10.1 11.6 10.1 11.3 10.1H10.5C10.2 10.1 9.7 10.2 9.3 10.7C8.9 11.2 7.8 12.2 7.8 14.3C7.8 16.4 9.3 18.4 9.5 18.7C9.7 19 12.4 23.3 16.7 25C20.2 26.4 20.9 26.1 21.7 26C22.5 25.9 24.2 25 24.5 24C24.8 23 24.8 22.2 24.7 22C24.6 21.8 24.3 21.7 23.8 21.5C23.3 21.2 21.2 20.2 20.8 20.1C20.4 19.9 20.1 19.9 19.8 20.3C19.5 20.8 18.7 21.7 18.4 22C18.1 22.3 17.9 22.3 17.4 22.1C16.9 21.8 15.3 21.3 13.4 19.6C11.9 18.3 10.9 16.7 10.6 16.2C10.3 15.7 10.6 15.4 10.8 15.2C11 15 11.3 14.6 11.5 14.3C11.7 14 11.8 13.8 12 13.5C12.2 13.2 12.1 12.9 12 12.7C11.9 12.5 11.1 10.5 12.2 10.8Z"
+                fill="#E9E5D8"
+              />
+            </svg>
+            <span>WhatsApp Business</span>
+            <span class="wa-chevron">›</span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <svg class="footer-labware" viewBox="0 0 90 70" fill="none" aria-hidden="true">
+        <path d="M24 10H38M27 10V24L12 56C11 58.5 12.8 61 15.5 61H46.5C49.2 61 51 58.5 49.8 56L35 24V10" stroke="#C49B45" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M18 45H44" stroke="#C49B45" stroke-width="2" stroke-dasharray="3 3"/>
+        <circle cx="28" cy="52" r="2" fill="#C49B45"/>
+        <circle cx="35" cy="49" r="1.5" fill="#C49B45"/>
+        <rect x="60" y="14" width="14" height="47" rx="7" stroke="#C49B45" stroke-width="2.2"/>
+        <line x1="57" y1="14" x2="77" y2="14" stroke="#C49B45" stroke-width="2.2" stroke-linecap="round"/>
+        <line x1="60" y1="34" x2="74" y2="34" stroke="#C49B45" stroke-width="2"/>
+      </svg>
+
+      <p class="footer-quote">Estude com confiança. Conquiste seus objetivos!</p>
+
+      <div class="footer-right-art" aria-hidden="true">
+        <svg viewBox="0 0 220 75" fill="none">
+          <path
+            d="M34 32C34 22 22 18 16 25C10 32 16 44 34 57C52 44 58 32 52 25C46 18 34 22 34 32Z"
+            stroke="#C49B45"
+            stroke-width="2.2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <path
+            d="M34 57C55 62 72 36 96 42C116 47 125 60 144 52"
+            stroke="#C49B45"
+            stroke-width="2"
+            stroke-linecap="round"
+          />
+          <g stroke="#7D8C78" stroke-width="1.8">
+            <polygon points="165,12 184,23 184,45 165,56 146,45 146,23"/>
+            <polygon points="184,23 203,12 220,22 220,44 203,55 184,45"/>
+            <line x1="165" y1="56" x2="165" y2="72"/>
+            <line x1="203" y1="55" x2="203" y2="72"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/script.js"></script>
+</body>
+</html>
