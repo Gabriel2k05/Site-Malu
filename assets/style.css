@@ -114,7 +114,7 @@ ul {
 }
 
 .nav-divider {
-  width: 1.5px;
+  width: 1px;
   height: 42px;
   background-color: var(--green-dark);
   opacity: 0.75;
@@ -1206,7 +1206,7 @@ ul {
 .photo-composition {
   position: relative;
   width: 100%;
-  max-width: 410px;
+  max-width: 470px;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -1214,8 +1214,8 @@ ul {
 }
 
 .oval-frame-outer {
-  width: 310px;
-  height: 415px;
+  width: 365px;
+  height: 485px;
   border-radius: 999px;
   border: 2px solid #96947A;
   padding: 12px;

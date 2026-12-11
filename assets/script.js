@@ -45,7 +45,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Basta substituir pelo número oficial da professora (DDI + DDD + Número, apenas dígitos)
   const WHATSAPP_CONFIG = {
-    phone: '5571999999999',
+    phone: '5571981053996',
     defaultMessage:
       'Olá, Malu! Vim pelo site do Reforço de Biomedicina e gostaria de agendar uma aula.'
   };
