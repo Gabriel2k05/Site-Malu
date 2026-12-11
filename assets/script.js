@@ -103,17 +103,17 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const FALLBACK_AGENDA_DATA = [
     ['Horário', 'Seg 14/12', 'Ter 15/12', 'Qua 16/12', 'Qui 17/12', 'Sex 18/12', 'Sáb 19/12'],
-    ['08:00', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Disponível'],
-    ['09:00', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Reservado'],
-    ['10:00', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Disponível'],
-    ['11:00', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Reservado'],
-    ['12:00', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Disponível'],
-    ['13:00', 'Disponível', 'Reservado', 'Disponível', 'Disponível', 'Reservado', 'Disponível'],
-    ['14:00', 'Disponível', 'Disponível', 'Reservado', 'Disponível', 'Disponível', 'Indisponível'],
-    ['15:00', 'Reservado', 'Disponível', 'Disponível', 'Reservado', 'Disponível', 'Indisponível'],
-    ['16:00', 'Disponível', 'Reservado', 'Disponível', 'Disponível', 'Reservado', 'Indisponível'],
-    ['17:00', 'Reservado', 'Disponível', 'Reservado', 'Reservado', 'Reservado', 'Indisponível'],
-    ['18:00', 'Disponível', 'Reservado', 'Disponível', 'Disponível', 'Disponível', 'Indisponível']
+    ['08:00', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível'],
+    ['09:00', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível'],
+    ['10:00', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível'],
+    ['11:00', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível'],
+    ['12:00', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível'],
+    ['13:00', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível'],
+    ['14:00', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível'],
+    ['15:00', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível'],
+    ['16:00', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível'],
+    ['17:00', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível'],
+    ['18:00', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível', 'Indisponível']
   ];
 
   function parseCsvToMatrix(csvText) {
