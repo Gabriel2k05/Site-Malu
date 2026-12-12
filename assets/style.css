@@ -1526,9 +1526,9 @@ ul {
               background-color var(--transition-fast);
 }
 
-/* Disponível: Verde oliva médio clicável */
+/* Disponível: Verde escuro */
 .pill-available {
-  background-color: #7D8E78;
+  background-color: #3A5A40;
   color: #FAF9F3;
   border: none;
   cursor: pointer;
@@ -1536,14 +1536,14 @@ ul {
 }
 
 .pill-available:hover {
-  background-color: #667861;
+  background-color: #3A5A40;
   transform: translateY(-2px) scale(1.04);
   box-shadow: 0 5px 12px rgba(30, 53, 36, 0.22);
 }
 
-/* Reservado: Verde musgo escuro */
+/* Reservado: Verde acizentado */
 .pill-reserved {
-  background-color: #3A5A40;
+  background-color: #7D8E78;
   color: #FAF9F3;
   cursor: default;
 }
@@ -1589,11 +1589,11 @@ ul {
 }
 
 .swatch-available {
-  background-color: #7D8E78;
+  background-color: #3A5A40;
 }
 
 .swatch-reserved {
-  background-color: #3E4D3C;
+  background-color: #7D8E78;
 }
 
 .legend-dash {
